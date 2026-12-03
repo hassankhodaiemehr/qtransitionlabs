@@ -543,7 +543,7 @@ script: /assets/js/home.js
             <ul class="home-signal-detail__list">
               <li>Every agency must submit a <strong>PQC Migration Plan</strong> to OMB and the Office of the National Cyber Director by <strong>October 22, 2026</strong>, including automated cryptographic inventory methodology, crypto‑agility architecture, and governance roles.</li>
               <li>Priority targets: post‑quantum <strong>key establishment</strong> for high‑value assets by <strong>December 31, 2030</strong>; <strong>PQC digital signatures</strong> for priority systems by end of <strong>2031</strong>.</li>
-              <li>Primary algorithms: NIST <strong>ML‑KEM</strong> (FIPS 203), <strong>ML‑DSA</strong> (FIPS 204), and <strong>SLH‑DSA</strong> (FIPS 205), with hybrid classical‑plus‑PQC modes expected during transition.</li>
+              <li>For <strong>National Security Systems</strong>, NSA’s 2 December 2026 advisory (<strong>PP‑26‑4956</strong>) requires immediate inventory, TLS 1.3, PQC roots of trust, and <strong>CNSA 2.0</strong> in new acquisitions. New commercial NSS must support CNSA 2.0 from <strong>2027</strong>; equipment that cannot is phased out by <strong>2030</strong>. General use is <strong>ML‑KEM‑1024</strong> and <strong>ML‑DSA‑87</strong>, not the smaller FIPS parameter sets.</li>
             </ul>
           </article>
           <article

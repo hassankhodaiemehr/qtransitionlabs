@@ -1,5 +1,5 @@
 meta:
-  updated: "September 2026"
+  updated: "December 2026"
   sources:
     - name: NIST Post-Quantum Cryptography project
       url: https://csrc.nist.gov/projects/post-quantum-cryptography
@@ -9,6 +9,8 @@ meta:
       url: https://csrc.nist.gov/pubs/ir/8547/final
     - name: OMB M-26-15 (June 24, 2026)
       url: https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf
+    - name: NSA PP-26-4956 — Immediate Actions to Push Toward Post-Quantum (December 2026)
+      url: https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF
 
 modules:
   - id: threat
@@ -25,7 +27,7 @@ modules:
     label: Migration roadmap
     eyebrow: Module 3
     title: From standards to execution
-    lead: Governments worldwide are publishing coordinated timelines. U.S. federal guidance (OMB M-26-15, June 2026) is the most detailed phased schedule published to date.
+    lead: Governments worldwide are publishing coordinated timelines. U.S. civilian agencies follow OMB M-26-15. National Security Systems follow CNSA 2.0, with NSA’s December 2026 advisory requiring immediate inventory, TLS, and acquisition steps.
   - id: families
     label: PQC families
     eyebrow: Module 4
@@ -202,6 +204,10 @@ timeline:
     title: Agency migration plans due
     detail: U.S. federal agencies must submit PQC Migration Plans to OMB and ONCD by October 22, 2026 — including CBOM methodology and crypto-agility architecture.
     phase: policy
+  - year: 2026
+    title: NSA immediate actions for NSS
+    detail: Advisory PP-26-4956 (2 December 2026) tells NSS owners, operators, and vendors to inventory cryptography, move TLS to 1.3, stand up PQC roots, and specify CNSA 2.0 in acquisitions now. New commercial NSS must support CNSA 2.0 algorithms from 2027; equipment that cannot is phased out by 2030. General-use parameters are ML-KEM-1024 and ML-DSA-87.
+    phase: policy
   - year: 2030
     title: PQC key establishment target
     detail: EO 14412 / M-26-15 target post-quantum key establishment for high-value assets and high-impact systems by December 31, 2030.
@@ -239,8 +245,8 @@ migration_phases:
 
 global_signals:
   - region: United States
-    policy: OMB M-26-15 · EO 14412
-    detail: Five-phase federal schedule; Oct 2026 migration plans; 2030/2031 priority targets.
+    policy: OMB M-26-15 · EO 14412 · NSA PP-26-4956
+    detail: Civilian agencies follow the five-phase federal schedule. National Security Systems must support CNSA 2.0 (ML-KEM-1024, ML-DSA-87) on new equipment from 2027, retire non-upgradable gear by 2030, and start NSA’s six immediate actions now.
   - region: Canada
     policy: ITS M40001 roadmap
     detail: Phased PQC migration across federal departments, agencies, and Crown corporations.
