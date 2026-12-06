@@ -291,3 +291,39 @@ body.light-mode .wallet-cta {
   display: inline-block;
   margin: 0.35rem 0.5rem;
 }
+
+.wallet-screenshot {
+  margin: 0 0 2.75rem;
+  padding: 0;
+}
+
+.wallet-screenshot__figure {
+  margin: 0;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md, 12px);
+  overflow: hidden;
+  background: var(--surface-raised, rgba(255, 255, 255, 0.04));
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+body.light-mode .wallet-screenshot__figure {
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+}
+
+.wallet-screenshot__img {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.wallet-screenshot__caption {
+  margin: 0;
+  padding: 0.85rem 1rem 1rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-muted, var(--text-body));
+  text-align: center;
+  border-top: 1px solid var(--border-default);
+}

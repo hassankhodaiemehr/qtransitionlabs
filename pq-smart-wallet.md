@@ -37,6 +37,23 @@ permalink: /pq-smart-wallet/
   </p>
 </section>
 
+<section class="wallet-screenshot reveal-target" aria-labelledby="pqsw-screenshot-heading">
+  <h2 id="pqsw-screenshot-heading" class="visually-hidden">Prototype screenshot</h2>
+  <figure class="wallet-screenshot__figure">
+    <img
+      class="wallet-screenshot__img"
+      src="{{ '/assets/img/pq-smart-wallet-screenshot.png' | relative_url }}"
+      width="390"
+      height="844"
+      alt="PQ Wallet web UI showing ETH balance, Send ETH with ML-DSA signing, key rotation, and guardian recovery with a seven-day veto window. Status badges indicate deployed account and registered ML-DSA key."
+      loading="lazy"
+    >
+    <figcaption class="wallet-screenshot__caption">
+      Web wallet prototype on a local chain: ML-DSA UserOperations (~1.3M gas in this transfer), key rotation, and optional PQ guardian with veto window.
+    </figcaption>
+  </figure>
+</section>
+
 <section class="wallet-compare reveal-target" aria-labelledby="pqsw-features-heading">
   <span class="section-eyebrow">Prototype capabilities</span>
   <h2 id="pqsw-features-heading">What we built</h2>
