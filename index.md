@@ -484,8 +484,9 @@ script: /assets/js/home.js
       </article>
     </div>
 
-    <div class="home-signals reveal-target" id="home-policy-signals">
+    <div class="home-signals reveal-target reveal-active" id="home-policy-signals">
       <span class="home-signals__label">Global policy signals</span>
+      <p class="home-signals__hint">Click a region to read details — Ctrl+click opens the official source in a new tab.</p>
       <div class="home-signals__buttons" role="tablist" aria-label="Global policy signals">
         <a
           href="https://www.whitehouse.gov/fact-sheets/2025/06/fact-sheet-president-donald-j-trump-reprioritizes-cybersecurity-efforts-to-protect-america/"
@@ -498,6 +499,28 @@ script: /assets/js/home.js
           target="_blank"
           rel="noopener noreferrer"
         >U.S. PQC mandate</a>
+        <a
+          href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+          class="home-signal"
+          data-signal="nsa"
+          role="tab"
+          aria-selected="false"
+          aria-controls="home-signal-panel-nsa"
+          id="home-signal-tab-nsa"
+          target="_blank"
+          rel="noopener noreferrer"
+        >NSA NSS advisory</a>
+        <a
+          href="https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
+          class="home-signal"
+          data-signal="uk"
+          role="tab"
+          aria-selected="false"
+          aria-controls="home-signal-panel-uk"
+          id="home-signal-tab-uk"
+          target="_blank"
+          rel="noopener noreferrer"
+        >England &amp; UK</a>
         <a
           href="https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001"
           class="home-signal"
@@ -549,7 +572,49 @@ script: /assets/js/home.js
             <ul class="home-signal-detail__list">
               <li>Every agency must submit a <strong>PQC Migration Plan</strong> to OMB and the Office of the National Cyber Director by <strong>October 22, 2026</strong>, including automated cryptographic inventory methodology, crypto‑agility architecture, and governance roles.</li>
               <li>Priority targets: post‑quantum <strong>key establishment</strong> for high‑value assets by <strong>December 31, 2030</strong>; <strong>PQC digital signatures</strong> for priority systems by end of <strong>2031</strong>.</li>
-              <li>For <strong>National Security Systems</strong>, NSA’s 2 December 2026 advisory (<strong>PP‑26‑4956</strong>) requires immediate inventory, TLS 1.3, PQC roots of trust, and <strong>CNSA 2.0</strong> in new acquisitions. New commercial NSS must support CNSA 2.0 from <strong>2027</strong>; equipment that cannot is phased out by <strong>2030</strong>. General use is <strong>ML‑KEM‑1024</strong> and <strong>ML‑DSA‑87</strong>, not the smaller FIPS parameter sets.</li>
+              <li>For <strong>National Security Systems</strong>, NSA’s <strong>2 December 2026</strong> advisory (<strong>PP‑26‑4956</strong>) requires immediate inventory, TLS&nbsp;1.3, PQC roots of trust, and <strong>CNSA&nbsp;2.0</strong> in new acquisitions. New commercial NSS must support CNSA&nbsp;2.0 from <strong>2027</strong>; equipment that cannot is phased out by <strong>2030</strong>. General use is <strong>ML‑KEM‑1024</strong> and <strong>ML‑DSA‑87</strong>. Select <strong>NSA NSS advisory</strong> above for the six‑step checklist, or read the <a href="/news/2026-12-02-nsa-immediate-actions-cnsa-2/">QTL briefing</a>.</li>
+            </ul>
+          </article>
+          <article
+            class="home-signal-detail"
+            id="home-signal-panel-nsa"
+            data-signal="nsa"
+            role="tabpanel"
+            aria-labelledby="home-signal-tab-nsa"
+            hidden
+          >
+            <h4 class="home-signal-detail__title">NSA immediate actions for National Security Systems</h4>
+            <p class="home-signal-detail__text">
+              On <strong>2 December 2026</strong> NSA published Cybersecurity Advisory <strong>PP‑26‑4956</strong>, <em>Immediate Actions to Push Toward Post‑Quantum</em>.
+              It does not change the CNSA 2.0 calendar restated on 1 October 2026. It orders NSS owners, operators, vendors, and the Defense Industrial Base
+              to start inventory, TLS, trust‑anchor, and acquisition work now — citing harvest‑now‑decrypt‑later risk and responsible disclosures from frontier AI labs.
+              The UK <strong>NCSC</strong> issued a same‑day public response — see <strong>England &amp; UK</strong> above.
+              <a href="/news/2026-12-02-nsa-immediate-actions-cnsa-2/">QTL briefing →</a>
+            </p>
+            <ul class="home-signal-detail__list">
+              <li><strong>Six ordered steps:</strong> cryptographic inventory across TLS, IPsec, SSH, PKI, and code signing; move to <strong>TLS 1.3</strong> (PQC where available); stand up <strong>PQC CAs and roots</strong>; reissue certificates and re‑sign firmware; apply vendor updates and disable non‑PQC defaults; triage systems that cannot migrate.</li>
+              <li><strong>Procurement:</strong> specify <strong>CNSA 2.0</strong> in new buys, prefer validated products, and treat <strong>firmware signatures and hardware roots of trust</strong> as urgent — they often cannot be changed after purchase.</li>
+              <li><strong>Calendar:</strong> new commercial NSS must support CNSA 2.0 from <strong>2027</strong>; non‑upgradable legacy equipment is phased out by <strong>2030</strong>. General use requires <strong>ML‑KEM‑1024</strong> and <strong>ML‑DSA‑87</strong>, not the smaller NIST FIPS parameter sets.</li>
+            </ul>
+          </article>
+          <article
+            class="home-signal-detail"
+            id="home-signal-panel-uk"
+            data-signal="uk"
+            role="tabpanel"
+            aria-labelledby="home-signal-tab-uk"
+            hidden
+          >
+            <h4 class="home-signal-detail__title">UK NCSC — urgent PQC migration (England &amp; UK)</h4>
+            <p class="home-signal-detail__text">
+              On <strong>2 December 2026</strong> the UK <strong>National Cyber Security Centre</strong> (NCSC, part of GCHQ) urged organisations to accelerate post‑quantum migration
+              in line with existing NCSC timelines, responding directly to the NSA advisory on risks to cryptographic systems in use today.
+              NCSC did not publish new “by” dates; it reinforced that migration is essential and that leaders should act now rather than defer mobilisation.
+            </p>
+            <ul class="home-signal-detail__list">
+              <li><strong>NCSC timelines (unchanged):</strong> organisations with high‑value data, critical systems, or complex dependencies should complete the <strong>highest‑priority PQC actions by 1 January 2031</strong>, with discovery and planning work on existing NCSC guidance (including understanding the digital estate ahead of wider rollout).</li>
+              <li><strong>Do now:</strong> adopt NCSC‑recommended <strong>PQC profiles for TLS</strong>, map supplier and cloud dependencies, and confirm <strong>cloud providers’ PQC roadmaps</strong>; improve overall cyber resilience while migrating in a measured way.</li>
+              <li><strong>Government:</strong> the <strong>Government Cyber Action Plan</strong> commits to a government‑wide PQC road map by <strong>April 2027</strong>. Ministers told Parliament on <strong>3 December 2026</strong> there is no assessed immediate widespread break, but that essential services and suppliers should migrate on NCSC timescales — aligned with allied coordination (including the <strong>Bank of England / U.S. Treasury</strong> financial‑sector work).</li>
             </ul>
           </article>
           <article

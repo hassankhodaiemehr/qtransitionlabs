@@ -1972,6 +1972,19 @@ body.light-mode .home-why-card__text {
   margin-bottom: 0.15rem;
 }
 
+.home-signals__hint {
+  width: 100%;
+  text-align: center;
+  margin: 0 0 0.25rem;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: #8B949E;
+}
+
+body.light-mode .home-signals__hint {
+  color: #6B7280;
+}
+
 .home-signals__buttons {
   display: flex;
   flex-wrap: wrap;

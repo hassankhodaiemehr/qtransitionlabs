@@ -178,6 +178,8 @@ function initPolicySignalPanel() {
   if (!buttons.length || !details.length || !panel) return;
 
   var defaultId = buttons[0].getAttribute('data-signal');
+  var selectedId = defaultId;
+  var previewHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
   function activate(id) {
     if (!id) return;
@@ -198,20 +200,35 @@ function initPolicySignalPanel() {
   }
 
   buttons.forEach(function (btn) {
-    btn.addEventListener('mouseenter', function () {
-      activate(btn.getAttribute('data-signal'));
+    var signalId = btn.getAttribute('data-signal');
+
+    btn.addEventListener('click', function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+        return;
+      }
+      event.preventDefault();
+      selectedId = signalId;
+      activate(signalId);
     });
+
+    if (previewHover) {
+      btn.addEventListener('mouseenter', function () {
+        activate(signalId);
+      });
+    }
 
     btn.addEventListener('focus', function () {
-      activate(btn.getAttribute('data-signal'));
+      activate(signalId);
     });
   });
 
-  root.addEventListener('mouseleave', function () {
-    activate(defaultId);
-  });
+  if (previewHover) {
+    root.addEventListener('mouseleave', function () {
+      activate(selectedId);
+    });
+  }
 
-  activate(defaultId);
+  activate(selectedId);
 }
 
 function initHomeCounters() {

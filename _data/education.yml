@@ -253,6 +253,9 @@ global_signals:
   - region: United States
     policy: OMB M-26-15 · EO 14412 · NSA PP-26-4956
     detail: Civilian agencies follow the five-phase federal schedule. National Security Systems must support CNSA 2.0 (ML-KEM-1024, ML-DSA-87) on new equipment from 2027, retire non-upgradable gear by 2030, and start NSA’s six immediate actions now.
+  - region: United Kingdom
+    policy: NCSC PQC timelines · 2 December 2026 statement
+    detail: Same day as the NSA advisory, NCSC urged urgent action on existing migration timelines—highest-priority systems by 1 January 2031, PQC TLS profiles, and cloud-provider plans—with a government-wide road map due April 2027.
   - region: Canada
     policy: ITS M40001 roadmap
     detail: Phased PQC migration across federal departments, agencies, and Crown corporations.
