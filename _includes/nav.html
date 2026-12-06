@@ -25,10 +25,10 @@
       <a href="{{ '/' | relative_url }}" class="nav-link{% if page.url == '/' or page.url == '/index.html' %} active{% endif %}">Home</a>
       <a href="{{ '/team/' | relative_url }}" class="nav-link{% if page.url contains '/team' %} active{% endif %}">Team</a>
       <a href="{{ '/services/' | relative_url }}" class="nav-link{% if page.url contains '/services' %} active{% endif %}">Services</a>
-      <div class="nav-dropdown{% if page.url contains '/pqc-readiness' or page.url contains '/qtl-wallet' or page.url contains '/demo' %} is-active{% endif %}" id="nav-solutions">
+      <div class="nav-dropdown{% if page.url contains '/pqc-readiness' or page.url contains '/qtl-wallet' or page.url contains '/pq-smart-wallet' or page.url contains '/demo' %} is-active{% endif %}" id="nav-solutions">
         <button
           type="button"
-          class="nav-link nav-dropdown__toggle{% if page.url contains '/pqc-readiness' or page.url contains '/qtl-wallet' or page.url contains '/demo' %} active{% endif %}"
+          class="nav-link nav-dropdown__toggle{% if page.url contains '/pqc-readiness' or page.url contains '/qtl-wallet' or page.url contains '/pq-smart-wallet' or page.url contains '/demo' %} active{% endif %}"
           id="nav-solutions-toggle"
           aria-expanded="false"
           aria-haspopup="true"
@@ -56,6 +56,16 @@
             >
               <strong>SILMARILS Demo</strong>
               <span>Live ledger authentication demo</span>
+            </a>
+          </li>
+          <li role="none">
+            <a
+              href="{{ '/pq-smart-wallet/' | relative_url }}"
+              class="nav-dropdown__link{% if page.url contains '/pq-smart-wallet' %} is-current{% endif %}"
+              role="menuitem"
+            >
+              <strong>PQ Smart Wallet</strong>
+              <span>ML‑DSA ERC‑4337 prototype</span>
             </a>
           </li>
           <li role="none">

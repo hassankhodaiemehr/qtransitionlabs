@@ -284,6 +284,7 @@ script: /assets/js/home.js
             <ul class="home-about-facts__solutions">
               <li><a href="/pqc-readiness/">PQC Readiness</a> — interactive self‑assessment, CBOM methodology, and migration FAQ</li>
               <li><a href="/demo/">SILMARILS TDV</a> — 160‑byte designated‑verifier authentication for permissioned ledgers</li>
+              <li><a href="/pq-smart-wallet/">PQ Smart Wallet</a> — ERC‑4337 smart account, ML‑DSA only (PQ‑Vault research prototype)</li>
               <li><a href="/qtl-wallet/">QTL Wallet</a> — SIM‑anchored signing for government ID, banking, healthcare, and regulated sectors</li>
               <li><a href="/services/">PQC migration programs</a> — discovery, roadmap, pilot, and production rollout</li>
               <li>Quantum‑safe protocol engineering — hybrid TLS, PKI/HSM integration, crypto‑agile reference designs</li>
@@ -336,6 +337,11 @@ script: /assets/js/home.js
           <strong>SILMARILS TDV</strong>
           <span class="home-solutions__desc">160‑byte designated‑verifier auth for permissioned ledgers</span>
         </a>
+        <a href="/pq-smart-wallet/" class="home-solutions__card">
+          <span class="home-solutions__label">Prototype</span>
+          <strong>PQ Smart Wallet</strong>
+          <span class="home-solutions__desc">Quantum‑safe ERC‑4337 account—ML‑DSA only, no ECDSA escape path</span>
+        </a>
         <a href="/qtl-wallet/" class="home-solutions__card">
           <span class="home-solutions__label">Architecture</span>
           <strong>QTL Wallet</strong>
@@ -368,7 +374,7 @@ script: /assets/js/home.js
         <span class="home-metric__label">Years PQC research</span>
       </div>
       <div class="home-metric">
-        <span class="home-metric__value" data-count="3">3</span>
+        <span class="home-metric__value" data-count="4">4</span>
         <span class="home-metric__label">Dedicated solutions built</span>
       </div>
       <div class="home-metric">

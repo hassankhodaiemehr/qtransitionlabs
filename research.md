@@ -121,7 +121,7 @@ permalink: /research/
     <div class="pub-item" data-tags="pqc signatures blockchain">
       <div class="pub-title">SILMARILS-MV: Information-Theoretically Secure Multi-Verifier Signatures with Dealer-Free Key Issuance and Linear Aggregation for Permissioned Blockchains</div>
       <div class="pub-authors"><strong>Khadijeh Bagheri, Hassan Khodaiemehr, Chen Feng</strong></div>
-      <div class="pub-venue">arXiv preprint, 2026. <a href="https://arxiv.org/abs/2610.31814" target="_blank" rel="noopener noreferrer">arXiv:2610.31814</a> · <a href="{{ '/news/2026-10-silmarils-mv-multiverifier-signatures/' | relative_url }}">QTL analysis</a> · <a href="{{ '/demo/' | relative_url }}">SILMARILS demo</a></div>
+      <div class="pub-venue">arXiv preprint, 2026. <a href="https://arxiv.org/abs/2610.31814" target="_blank" rel="noopener noreferrer">arXiv:2610.31814</a> · <a href="{{ '/news/2026-10-silmarils-mv-multiverifier-signatures/' | relative_url }}">QTL analysis</a> · <a href="https://quantumzeitgeist.com/blockchains-signature-forgery-probability-bound-qq1q/" target="_blank" rel="noopener noreferrer">Quantum Zeitgeist</a> · <a href="{{ '/demo/' | relative_url }}">SILMARILS demo</a></div>
       <div class="pub-tags">
         <span class="pub-tag">PQC</span>
         <span class="pub-tag">Signatures</span>
@@ -145,7 +145,7 @@ permalink: /research/
     <div class="pub-item" data-tags="blockchain pqc">
       <div class="pub-title">PQ-Vault: Provably Quantum-Safe Asset Custody for Unmodified Ethereum</div>
       <div class="pub-authors"><strong>Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng</strong></div>
-      <div class="pub-venue">arXiv preprint, 2026. <a href="https://arxiv.org/abs/2610.29230" target="_blank" rel="noopener noreferrer">arXiv:2610.29230</a> · <a href="{{ '/news/2026-10-pq-vault-ethereum-custody/' | relative_url }}">QTL analysis</a></div>
+      <div class="pub-venue">arXiv preprint, 2026. <a href="https://arxiv.org/abs/2610.29230" target="_blank" rel="noopener noreferrer">arXiv:2610.29230</a> · <a href="{{ '/news/2026-10-pq-vault-ethereum-custody/' | relative_url }}">QTL analysis</a> · <a href="{{ '/pq-smart-wallet/' | relative_url }}">PQ Smart Wallet</a> · <a href="https://quantumzeitgeist.com/ethereum-validator-certificate-size-reduction-proof/" target="_blank" rel="noopener noreferrer">Quantum Zeitgeist</a></div>
       <div class="pub-tags">
         <span class="pub-tag">Blockchain</span>
         <span class="pub-tag">PQC</span>
