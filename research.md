@@ -95,6 +95,30 @@ permalink: /research/
   <div class="timeline">
 
     <div class="pub-item" data-tags="pqc">
+      <div class="pub-title">Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference</div>
+      <div class="pub-authors"><strong>Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng</strong></div>
+      <div class="pub-venue">arXiv preprint, 2026. <a href="https://arxiv.org/abs/2612.06368" target="_blank" rel="noopener noreferrer">arXiv:2612.06368</a> · <a href="https://github.com/hassankhodaiemehr/SuccinctPQ" target="_blank" rel="noopener noreferrer">SuccinctPQ</a> · <a href="https://arxiv.org/abs/2611.29188" target="_blank" rel="noopener noreferrer">prior preprint</a> · <a href="{{ '/news/2026-12-05-pq-vault-it-signatures-market-pq-response/' | relative_url }}">QTL perspective</a></div>
+      <div class="pub-tags">
+        <span class="pub-tag">PQC</span>
+        <span class="pub-tag">Zero-knowledge</span>
+      </div>
+
+      <button type="button" class="bibtex-toggle" aria-expanded="false">Show BibTeX ▼</button>
+      <div class="bibtex-box">
+@misc{khodaiemehr2026succinctpqfplm,
+  title={Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference},
+  author={Hassan Khodaiemehr and Khadijeh Bagheri and Chen Feng},
+  year={2026},
+  eprint={2612.06368},
+  archivePrefix={arXiv},
+  primaryClass={cs.CR},
+  url={https://arxiv.org/abs/2612.06368},
+  note={Project repository: https://github.com/hassankhodaiemehr/SuccinctPQ},
+}
+      </div>
+    </div>
+
+    <div class="pub-item" data-tags="pqc">
       <div class="pub-title">Ziv Meets Sumcheck: Zero-Knowledge Proofs of Floating-Point LLM Inference</div>
       <div class="pub-authors"><strong>Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng</strong></div>
       <div class="pub-venue">arXiv preprint, 2026. <a href="https://arxiv.org/abs/2611.29188" target="_blank" rel="noopener noreferrer">arXiv:2611.29188</a> · <a href="https://github.com/hassankhodaiemehr/SuccinctPQ" target="_blank" rel="noopener noreferrer">SuccinctPQ</a> · <a href="{{ '/news/2026-12-05-pq-vault-it-signatures-market-pq-response/' | relative_url }}">QTL perspective</a></div>
