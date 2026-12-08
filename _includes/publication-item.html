@@ -1,0 +1,13 @@
+<div class="pub-item" data-tags="{{ include.pub.tags | join: ' ' }}">
+  <div class="pub-title">{{ include.pub.title }}</div>
+  <div class="pub-authors">{{ include.pub.authors_html }}</div>
+  <div class="pub-venue">{{ include.pub.venue_type }}, {{ include.pub.year }}.{% for link in include.pub.links %}{% if forloop.first %} {% else %} · {% endif %}<a href="{% if link.external %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}"{% if link.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ link.label }}</a>{% endfor %}</div>
+  <div class="pub-tags">
+    {% for tag in include.pub.display_tags %}
+    <span class="pub-tag">{{ tag }}</span>
+    {% endfor %}
+  </div>
+
+  <button type="button" class="bibtex-toggle" aria-expanded="false">Show BibTeX ▼</button>
+  <div class="bibtex-box">{{ include.pub.bibtex }}</div>
+</div>

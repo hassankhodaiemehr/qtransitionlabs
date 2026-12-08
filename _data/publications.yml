@@ -1,0 +1,196 @@
+- title: "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference"
+  authors_html: "<strong>Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng</strong>"
+  year: 2026
+  venue_type: arXiv preprint
+  tags: [pqc]
+  display_tags: [PQC, Zero-knowledge]
+  links:
+    - label: "arXiv:2612.06368"
+      url: https://arxiv.org/abs/2612.06368
+      external: true
+    - label: SuccinctPQ
+      url: https://github.com/hassankhodaiemehr/SuccinctPQ
+      external: true
+    - label: prior preprint
+      url: https://arxiv.org/abs/2611.29188
+      external: true
+    - label: QTL perspective
+      url: /news/2026-12-05-pq-vault-it-signatures-market-pq-response/
+  bibtex: |
+    @misc{khodaiemehr2026succinctpqfplm,
+      title={Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference},
+      author={Hassan Khodaiemehr and Khadijeh Bagheri and Chen Feng},
+      year={2026},
+      eprint={2612.06368},
+      archivePrefix={arXiv},
+      primaryClass={cs.CR},
+      url={https://arxiv.org/abs/2612.06368},
+      note={Project repository: https://github.com/hassankhodaiemehr/SuccinctPQ},
+    }
+
+- title: "Ziv Meets Sumcheck: Zero-Knowledge Proofs of Floating-Point LLM Inference"
+  authors_html: "<strong>Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng</strong>"
+  year: 2026
+  venue_type: arXiv preprint
+  tags: [pqc]
+  display_tags: [PQC, Zero-knowledge]
+  links:
+    - label: "arXiv:2611.29188"
+      url: https://arxiv.org/abs/2611.29188
+      external: true
+    - label: SuccinctPQ
+      url: https://github.com/hassankhodaiemehr/SuccinctPQ
+      external: true
+    - label: QTL perspective
+      url: /news/2026-12-05-pq-vault-it-signatures-market-pq-response/
+  bibtex: |
+    @misc{khodaiemehr2026zivsumcheck,
+      title={Ziv Meets Sumcheck: Zero-Knowledge Proofs of Floating-Point LLM Inference},
+      author={Hassan Khodaiemehr and Khadijeh Bagheri and Chen Feng},
+      year={2026},
+      eprint={2611.29188},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2611.29188},
+      note={Project repository: https://github.com/hassankhodaiemehr/SuccinctPQ},
+    }
+
+- title: "SILMARILS-MV: Information-Theoretically Secure Multi-Verifier Signatures with Dealer-Free Key Issuance and Linear Aggregation for Permissioned Blockchains"
+  authors_html: "<strong>Khadijeh Bagheri, Hassan Khodaiemehr, Chen Feng</strong>"
+  year: 2026
+  venue_type: arXiv preprint
+  tags: [pqc, signatures, blockchain]
+  display_tags: [PQC, Signatures, Blockchain]
+  links:
+    - label: "arXiv:2610.31814"
+      url: https://arxiv.org/abs/2610.31814
+      external: true
+    - label: QTL analysis
+      url: /news/2026-10-silmarils-mv-multiverifier-signatures/
+    - label: Quantum Zeitgeist
+      url: https://quantumzeitgeist.com/blockchains-signature-forgery-probability-bound-qq1q/
+      external: true
+    - label: SILMARILS demo
+      url: /demo/
+  bibtex: |
+    @misc{bagheri2026silmarilsmv,
+      title={SILMARILS-MV: Information-Theoretically Secure Multi-Verifier Signatures with Dealer-Free Key Issuance and Linear Aggregation for Permissioned Blockchains},
+      author={Khadijeh Bagheri and Hassan Khodaiemehr and Chen Feng},
+      year={2026},
+      eprint={2610.31814},
+      archivePrefix={arXiv},
+      primaryClass={cs.CR},
+      url={https://arxiv.org/abs/2610.31814},
+    }
+
+- title: "PQ-Vault: Provably Quantum-Safe Asset Custody for Unmodified Ethereum"
+  authors_html: "<strong>Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng</strong>"
+  year: 2026
+  venue_type: arXiv preprint
+  tags: [blockchain, pqc]
+  display_tags: [Blockchain, PQC]
+  links:
+    - label: "arXiv:2610.29230"
+      url: https://arxiv.org/abs/2610.29230
+      external: true
+    - label: QTL analysis
+      url: /news/2026-10-pq-vault-ethereum-custody/
+    - label: PQ Smart Wallet
+      url: /pq-smart-wallet/
+    - label: Quantum Zeitgeist
+      url: https://quantumzeitgeist.com/ethereum-validator-certificate-size-reduction-proof/
+      external: true
+  bibtex: |
+    @misc{khodaiemehr2026pqvault,
+      title={PQ-Vault: Provably Quantum-Safe Asset Custody for Unmodified Ethereum},
+      author={Hassan Khodaiemehr and Khadijeh Bagheri and Chen Feng},
+      year={2026},
+      eprint={2610.29230},
+      archivePrefix={arXiv},
+      primaryClass={cs.CR},
+      url={https://arxiv.org/abs/2610.29230},
+    }
+
+- title: "SILMARILS: Information-Theoretic and Quantum-Secure Designated-Verifier Signatures"
+  authors_html: "<strong>Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng</strong>, Dariia Porechna"
+  year: 2026
+  venue_type: arXiv preprint
+  tags: [pqc, signatures]
+  display_tags: [PQC, Signatures]
+  links:
+    - label: "arXiv:2605.03230"
+      url: https://arxiv.org/abs/2605.03230
+      external: true
+    - label: Interactive demo
+      url: /demo/
+  bibtex: |
+    @misc{khodaiemehr2026silmarilsinformationtheoreticquantumsecuredesignatedverifier,
+      title={SILMARILS: Information-Theoretic and Quantum-Secure Designated-Verifier Signatures},
+      author={Hassan Khodaiemehr and Khadijeh Bagheri and Chen Feng and Dariia Porechna},
+      year={2026},
+      eprint={2605.03230},
+      archivePrefix={arXiv},
+      primaryClass={cs.CR},
+      url={https://arxiv.org/abs/2605.03230},
+    }
+
+- title: "NIROPoK-Based Post-Quantum Sidechain Design on Ethereum"
+  authors_html: "<strong>Hassan Khodaiemehr, Khadijeh Bagheri</strong>, Saeid Yazdinejad, <strong>Chen Feng</strong>"
+  year: 2026
+  venue_type: Cryptology ePrint Archive
+  tags: [blockchain, pqc]
+  display_tags: [Blockchain, PQC]
+  links:
+    - label: ePrint
+      url: https://eprint.iacr.org/2026/401
+      external: true
+  bibtex: |
+    @misc{cryptoeprint:2026/401,
+      author = {Hassan Khodaiemehr and Khadijeh Bagheri and Saeid Yazdinejad and Chen Feng},
+      title = {{NIROPoK}-Based Post-Quantum Sidechain Design on Ethereum},
+      howpublished = {Cryptology {ePrint} Archive, Paper 2026/401},
+      year = {2026},
+      url = {https://eprint.iacr.org/2026/401}
+    }
+
+- title: "Blockchain Security Risk Assessment in Quantum Era, Migration Strategies, and Proactive Defense"
+  authors_html: "Yaser Baseri, Abdelhakim Hafid, Yahya Shahsavari, Dimitrios Makrakis, <strong>Hassan Khodaiemehr</strong>"
+  year: 2026
+  venue_type: IEEE Communications Surveys &amp; Tutorials
+  tags: [surveys, blockchain]
+  display_tags: [Surveys, Blockchain]
+  links:
+    - label: DOI
+      url: https://doi.org/10.1109/COMST.2025.3621113
+      external: true
+  bibtex: |
+    @ARTICLE{11202410,
+      author={Baseri, Yaser and Hafid, Abdelhakim and Shahsavari, Yahya and Makrakis, Dimitrios and Khodaiemehr, Hassan},
+      journal={IEEE Communications Surveys & Tutorials},
+      title={Blockchain Security Risk Assessment in Quantum Era, Migration Strategies, and Proactive Defense},
+      year={2026},
+      volume={28},
+      pages={2925-2964},
+      doi={10.1109/COMST.2025.3621113}
+    }
+
+- title: "Navigating the Quantum Computing Threat Landscape for Blockchains: A Comprehensive Survey"
+  authors_html: "<strong>Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng</strong>"
+  year: 2026
+  venue_type: Computer Science Review
+  tags: [surveys, blockchain]
+  display_tags: [Surveys, Blockchain]
+  links:
+    - label: ScienceDirect
+      url: https://www.sciencedirect.com/science/article/pii/S1574013725001224
+      external: true
+  bibtex: |
+    @article{KHODAIEMEHR2026100846,
+      title = {Navigating the quantum computing threat landscape for blockchains: A comprehensive survey},
+      journal = {Computer Science Review},
+      volume = {59},
+      pages = {100846},
+      year = {2026},
+      author = {Hassan Khodaiemehr and Khadijeh Bagheri and Chen Feng},
+      doi = {10.1016/j.cosrev.2025.100846}
+    }
