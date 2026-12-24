@@ -146,6 +146,9 @@ body.light-mode .news-read-more:hover {
   padding-top: 2rem;
   padding-bottom: 3rem;
 }
+.news-article-page:has(.cn-list) .page-section {
+  max-width: 980px;
+}
 
 .news-back-link {
   display: inline-block;

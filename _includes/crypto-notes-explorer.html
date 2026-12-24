@@ -1,0 +1,57 @@
+{% assign notes = site.data.crypto_notes %}
+<p class="cn-count" id="cn-count" aria-live="polite"></p>
+<div class="cn-controls reveal-target" role="group" aria-label="Filter notes by group">
+  <button type="button" class="filter-btn active" data-cn-filter="all">All</button>
+  <button type="button" class="filter-btn" data-cn-filter="applied">Applied PQC</button>
+  <button type="button" class="filter-btn" data-cn-filter="foundations">PKE foundations</button>
+  <button type="button" class="filter-btn" data-cn-filter="tools">Standard tools</button>
+  <button type="button" class="filter-btn" data-cn-filter="complexity">Complexity &amp; math</button>
+  <button type="button" class="filter-btn" data-cn-filter="formal">Formal bridge</button>
+  <button type="button" class="filter-btn" data-cn-filter="guide">Index</button>
+</div>
+<div class="cn-controls reveal-target" role="group" aria-label="Filter and sort notes">
+  <input type="search" id="cn-search" placeholder="Search titles, summaries, tags — e.g. ML-DSA, LPN, sponge, undecidable…" aria-label="Search notes">
+  <select id="cn-relevance" aria-label="Filter by QTL relevance">
+    <option value="all">Relevance: all</option>
+    <option value="Direct">Direct</option>
+    <option value="Foundational">Foundational</option>
+    <option value="Contextual">Contextual</option>
+    <option value="Guide">Guide</option>
+  </select>
+  <select id="cn-importance" aria-label="Filter by minimum QTL importance">
+    <option value="0">QTL importance: all</option>
+    <option value="5">Importance 5 only</option>
+    <option value="4">Importance 4+</option>
+    <option value="3">Importance 3+</option>
+  </select>
+  <select id="cn-sort" aria-label="Sort notes">
+    <option value="number">Sort: note number</option>
+    <option value="importance">Sort: QTL importance (high → low)</option>
+    <option value="title">Sort: title A–Z</option>
+  </select>
+  <label class="cn-check"><input type="checkbox" id="cn-extra"> Extraordinary claims only</label>
+  <button type="button" class="filter-btn" id="cn-reset">Reset</button>
+</div>
+
+<div class="cn-list" id="cn-list">
+  {% for note in notes %}
+  <article class="cn-item" data-cn-item data-category="{{ note.category }}" data-relevance="{{ note.relevance }}" data-importance="{{ note.importance }}" data-extra="{{ note.extraordinary }}" data-id="{{ note.id }}" data-title="{{ note.title | downcase }}">
+    <button type="button" class="cn-item-head" data-cn-toggle aria-expanded="false">
+      <span class="cn-id">{{ note.id }}</span>
+      <span class="cn-item-title">{{ note.title }}</span>
+      <span class="cn-dots" title="QTL importance {{ note.importance }}/5" aria-label="QTL importance {{ note.importance }} of 5">{% for i in (1..5) %}<span class="cn-dot{% if i <= note.importance %} cn-dot--on{% endif %}"></span>{% endfor %}</span>
+      <span class="cn-item-meta">{{ note.relevance }}{% if note.extraordinary %} · <span class="cn-badge cn-badge--extra">Extraordinary claim</span>{% endif %}</span>
+      <span class="cn-chevron" aria-hidden="true">▸</span>
+    </button>
+    <div class="cn-detail" hidden>
+      <p class="cn-detail-meta"><strong>Group:</strong> {{ note.category_label }} · <strong>QTL relevance:</strong> {{ note.relevance }} · <strong>QTL importance:</strong> {{ note.importance }}/5{% if note.tags.size > 0 %} · <strong>Topics:</strong> {{ note.tags | join: ", " }}{% endif %}</p>
+      <h4>Summary of findings</h4>
+      <p>{{ note.summary }}</p>
+      <h4>Importance for QTL</h4>
+      <p>{{ note.qtl_importance }}</p>
+      <p><a href="{{ note.url }}">Open note {{ note.id }} on GitHub →</a>{% if note.extraordinary %} · <em>Extraordinary claim — verify independently before citing.</em>{% endif %}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+<p class="cn-empty" id="cn-empty" hidden>No notes match those filters. <button type="button" class="filter-btn" id="cn-reset2">Reset filters</button></p>

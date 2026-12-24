@@ -24,6 +24,9 @@
   {% if page.stylesheet %}
   <link rel="stylesheet" href="{{ page.stylesheet | relative_url }}">
   {% endif %}
+  {% if page.stylesheet_extra %}
+  <link rel="stylesheet" href="{{ page.stylesheet_extra | relative_url }}">
+  {% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/enterprise.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/warm-theme.css' | relative_url }}">
   {% include analytics-head.html %}
