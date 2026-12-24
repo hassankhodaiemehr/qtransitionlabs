@@ -1,3 +1,51 @@
+- title: "On the Low-Noise Quantum Capacity of the Depolarizing Channel"
+  authors_html: "<strong>Hassan Khodaiemehr, Chen Feng</strong>"
+  year: 2026
+  venue_type: arXiv preprint
+  tags: []
+  display_tags: [Quantum information, Coding theory]
+  links:
+    - label: "arXiv:2612.27233"
+      url: https://arxiv.org/abs/2612.27233
+      external: true
+    - label: PDF
+      url: https://arxiv.org/pdf/2612.27233
+      external: true
+  bibtex: |
+    @misc{khodaiemehr2026depolarizing,
+      title={On the Low-Noise Quantum Capacity of the Depolarizing Channel},
+      author={Hassan Khodaiemehr and Chen Feng},
+      year={2026},
+      eprint={2612.27233},
+      archivePrefix={arXiv},
+      primaryClass={quant-ph},
+      url={https://arxiv.org/abs/2612.27233},
+    }
+
+- title: "Auditing Backdoors in Quantum Learning Models with Queries and State Copies"
+  authors_html: "<strong>Hassan Khodaiemehr, Chen Feng</strong>"
+  year: 2026
+  venue_type: arXiv preprint
+  tags: []
+  display_tags: [Quantum learning, Security]
+  links:
+    - label: "arXiv:2612.25424"
+      url: https://arxiv.org/abs/2612.25424
+      external: true
+    - label: PDF
+      url: https://arxiv.org/pdf/2612.25424
+      external: true
+  bibtex: |
+    @misc{khodaiemehr2026quantumbackdoors,
+      title={Auditing Backdoors in Quantum Learning Models with Queries and State Copies},
+      author={Hassan Khodaiemehr and Chen Feng},
+      year={2026},
+      eprint={2612.25424},
+      archivePrefix={arXiv},
+      primaryClass={quant-ph},
+      url={https://arxiv.org/abs/2612.25424},
+    }
+
 - title: "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference"
   authors_html: "<strong>Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng</strong>"
   year: 2026

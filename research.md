@@ -112,6 +112,8 @@ permalink: /research/
   <ul>
     <li><a href="/news/2026-11-30-anthropic-galactic-quantum-algorithms-lattices/">SEACheck and Lunara (2026)</a>: validity assessment and response to Anthropic's November 2026 quantum-algorithms lattice release.</li>
     <li><a href="/news/2026-12-23-anthropic-crypto-notes-classified/">Anthropic's Crypto-Notes, Classified (2026)</a>: News briefing and interactive explorer for Anthropic's 222 rough cryptography notes (000001–000222) — classified by theme and QTL relevance, with per-note findings, importance ratings, and verification caveats. Full reading guide: <a href="/anthropic-crypto-notes/">/anthropic-crypto-notes/</a>.</li>
+    <li><a href="https://arxiv.org/abs/2612.27233">On the Low-Noise Quantum Capacity of the Depolarizing Channel (arXiv:2612.27233)</a>: low-noise hashing results for the qubit depolarizing channel. The paper does not settle the capacity; it proves hashing converses for broad input classes and reduces the remaining case to one inequality.</li>
+    <li><a href="https://arxiv.org/abs/2612.25424">Auditing Backdoors in Quantum Learning Models (arXiv:2612.25424)</a>: when a buyer of a quantum learning model can detect a planted backdoor from queries or copies of the delivered state, and why a contract should fix the delivered state as well as the predictions.</li>
   </ul>
 
   <div class="research-cta">
