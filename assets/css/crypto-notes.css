@@ -27,3 +27,29 @@ body.light-mode .cn-controls input[type="search"] { border-color: rgba(0,0,0,.25
 body.light-mode .cn-table th, body.light-mode .cn-table td { border-bottom-color: rgba(0,0,0,.1); }
 .cn-table th { font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; opacity:.75; }
 @media (max-width:640px){ .cn-table th:nth-child(3), .cn-table td:nth-child(3){display:none;} }
+
+/* Interactive explorer */
+.cn-controls select { padding:.55rem .7rem; border-radius:8px; border:1px solid rgba(255,255,255,.25); background:transparent; color:inherit; font-size:.95rem; }
+body.light-mode .cn-controls select { border-color: rgba(0,0,0,.25); }
+.cn-controls select option { color:#111; }
+.cn-check { display:inline-flex; align-items:center; gap:.4rem; font-size:.95rem; cursor:pointer; }
+.cn-list { display:flex; flex-direction:column; gap:.5rem; margin:1rem 0; }
+.cn-item { border:1px solid rgba(255,255,255,.12); border-radius:10px; overflow:hidden; }
+body.light-mode .cn-item { border-color: rgba(0,0,0,.12); }
+.cn-item--open { border-color: rgba(210,168,0,.55); }
+.cn-item-head { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; width:100%; text-align:left; background:transparent; border:0; color:inherit; font:inherit; padding:.65rem .9rem; cursor:pointer; }
+.cn-item-head:hover { background:rgba(255,255,255,.04); }
+body.light-mode .cn-item-head:hover { background:rgba(0,0,0,.04); }
+.cn-item-title { font-weight:600; flex:1 1 260px; }
+.cn-item-meta { font-size:.85rem; opacity:.75; }
+.cn-chevron { transition:transform .15s ease; opacity:.7; }
+.cn-item--open .cn-chevron { transform:rotate(90deg); }
+.cn-dots { display:inline-flex; gap:3px; }
+.cn-dot { width:9px; height:9px; border-radius:50%; border:1px solid rgba(210,168,0,.8); display:inline-block; }
+.cn-dot--on { background:#d2a800; }
+.cn-detail { padding:.2rem .9rem 1rem; border-top:1px solid rgba(255,255,255,.08); }
+body.light-mode .cn-detail { border-top-color: rgba(0,0,0,.08); }
+.cn-detail h4 { margin:.8rem 0 .3rem; font-size:.95rem; }
+.cn-detail p { margin:.3rem 0; line-height:1.55; font-size:.95rem; }
+.cn-detail-meta { font-size:.88rem; opacity:.85; }
+.cn-empty { margin:1rem 0; }

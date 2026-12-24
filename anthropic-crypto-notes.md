@@ -9,7 +9,7 @@ permalink: /anthropic-crypto-notes/
 
 {% assign notes = site.data.crypto_notes %}
 
-<div class="page-section">
+<div class="page-section" markdown="1">
 
 <div class="page-banner-group">
   {% include page-banner-bg.html %}
@@ -133,7 +133,12 @@ survives independent checking.
 - **Nothing here changes deployment guidance today.** Keep ML-KEM, ML-DSA and SLH-DSA on the roadmap. No note in
   this set is a practical break of a NIST parameter set, and none has passed peer review.
 
-## Full classified index
+## Interactive classification explorer
+
+**Click any note** to open its summary of findings and its importance for QTL. Filter by group, relevance,
+or minimum QTL importance (1–5), search titles *and* summaries, isolate extraordinary claims, or re-sort
+the list. QTL importance is QTL's rating: **5** = act/review now for our engineering or assurance work,
+**4** = high relevance to a QTL research/service line, **3** = foundational watch item, **2** = contextual.
 
 <p class="cn-count" id="cn-count" aria-live="polite"></p>
 <div class="cn-controls reveal-target" role="group" aria-label="Filter notes by group">
@@ -144,30 +149,61 @@ survives independent checking.
   <button type="button" class="filter-btn" data-cn-filter="complexity">Complexity &amp; math</button>
   <button type="button" class="filter-btn" data-cn-filter="formal">Formal bridge</button>
   <button type="button" class="filter-btn" data-cn-filter="guide">Index</button>
-  <input type="search" id="cn-search" placeholder="Search titles or numbers — e.g. ML-DSA, LPN, undecidable…" aria-label="Search notes by title or number">
+</div>
+<div class="cn-controls reveal-target" role="group" aria-label="Filter and sort notes">
+  <input type="search" id="cn-search" placeholder="Search titles, summaries, tags — e.g. ML-DSA, LPN, sponge, undecidable…" aria-label="Search notes">
+  <select id="cn-relevance" aria-label="Filter by QTL relevance">
+    <option value="all">Relevance: all</option>
+    <option value="Direct">Direct</option>
+    <option value="Foundational">Foundational</option>
+    <option value="Contextual">Contextual</option>
+    <option value="Guide">Guide</option>
+  </select>
+  <select id="cn-importance" aria-label="Filter by minimum QTL importance">
+    <option value="0">QTL importance: all</option>
+    <option value="5">Importance 5 only</option>
+    <option value="4">Importance 4+</option>
+    <option value="3">Importance 3+</option>
+  </select>
+  <select id="cn-sort" aria-label="Sort notes">
+    <option value="number">Sort: note number</option>
+    <option value="importance">Sort: QTL importance (high → low)</option>
+    <option value="title">Sort: title A–Z</option>
+  </select>
+  <label class="cn-check"><input type="checkbox" id="cn-extra"> Extraordinary claims only</label>
+  <button type="button" class="filter-btn" id="cn-reset">Reset</button>
 </div>
 
-<table class="cn-table">
-  <thead><tr><th>No.</th><th>Title (repository)</th><th>Group</th><th>QTL relevance</th><th>Flag</th></tr></thead>
-  <tbody>
+<div class="cn-list" id="cn-list">
   {% for note in notes %}
-    <tr data-cn-row="{{ note.category }}" data-cn-text="{{ note.id }} {{ note.title | downcase }} {{ note.category_label | downcase }}">
-      <td class="cn-id">{{ note.id }}</td>
-      <td><a href="{{ note.url }}">{{ note.title }}</a></td>
-      <td>{{ note.category_label }}</td>
-      <td>{{ note.relevance }}</td>
-      <td>{% if note.extraordinary %}<span class="cn-badge cn-badge--extra">Extraordinary claim</span>{% endif %}</td>
-    </tr>
+  <article class="cn-item" data-cn-item data-category="{{ note.category }}" data-relevance="{{ note.relevance }}" data-importance="{{ note.importance }}" data-extra="{{ note.extraordinary }}" data-id="{{ note.id }}" data-title="{{ note.title | downcase }}">
+    <button type="button" class="cn-item-head" data-cn-toggle aria-expanded="false">
+      <span class="cn-id">{{ note.id }}</span>
+      <span class="cn-item-title">{{ note.title }}</span>
+      <span class="cn-dots" title="QTL importance {{ note.importance }}/5" aria-label="QTL importance {{ note.importance }} of 5">{% for i in (1..5) %}<span class="cn-dot{% if i <= note.importance %} cn-dot--on{% endif %}"></span>{% endfor %}</span>
+      <span class="cn-item-meta">{{ note.relevance }}{% if note.extraordinary %} · <span class="cn-badge cn-badge--extra">Extraordinary claim</span>{% endif %}</span>
+      <span class="cn-chevron" aria-hidden="true">▸</span>
+    </button>
+    <div class="cn-detail" hidden>
+      <p class="cn-detail-meta"><strong>Group:</strong> {{ note.category_label }} · <strong>QTL relevance:</strong> {{ note.relevance }} · <strong>QTL importance:</strong> {{ note.importance }}/5{% if note.tags.size > 0 %} · <strong>Topics:</strong> {{ note.tags | join: ", " }}{% endif %}</p>
+      <h4>Summary of findings</h4>
+      <p>{{ note.summary }}</p>
+      <h4>Importance for QTL</h4>
+      <p>{{ note.qtl_importance }}</p>
+      <p><a href="{{ note.url }}">Open note {{ note.id }} on GitHub →</a>{% if note.extraordinary %} · <em>Extraordinary claim — verify independently before citing.</em>{% endif %}</p>
+    </div>
+  </article>
   {% endfor %}
-  </tbody>
-</table>
+</div>
+<p class="cn-empty" id="cn-empty" hidden>No notes match those filters. <button type="button" class="filter-btn" id="cn-reset2">Reset filters</button></p>
 
 ## Method and limits of this classification
 
 Titles and numbering are taken verbatim from the repository’s own index (note 000017, covering 000018–000221),
-from each applied note’s README heading (000001–000016), and from 000222. Group boundaries are the repository’s;
-QTL relevance and the “Extraordinary claim” flag are QTL’s, assigned from titles and, for the applied group, the
-notes’ own opening summaries. **QTL has not independently verified any proof in this set.** Before relying on a
+from each applied note’s README heading (000001–000016), and from 000222. Group boundaries are the repository’s.
+Each “Summary of findings” in the explorer is extracted from that note’s own README opening (lightly trimmed);
+each “Importance for QTL” rating (1–5) and text, the QTL relevance class, topic tags, and the “Extraordinary
+claim” flag are QTL’s — curated for the applied group and assigned from title and theme for the rest. **QTL has not independently verified any proof in this set.** Before relying on a
 note, read its `SOUNDNESS.md` and Lean coverage statement, and look for independent confirmation — the same
 discipline we applied to Anthropic’s November 2026 lattice release in our
 [validity assessment](/news/2026-11-30-anthropic-galactic-quantum-algorithms-lattices/).
