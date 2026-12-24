@@ -1,0 +1,2222 @@
+[
+ {
+  "id": "000001",
+  "title": "Threshold ML-DSA",
+  "slug": "000001-threshold-ml-dsa",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000001-threshold-ml-dsa",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000002",
+  "title": "Fast P-384 and P-521",
+  "slug": "000002-fast-p521-p384",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000002-fast-p521-p384",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000003",
+  "title": "Fast ML-KEM, ML-DSA and SHA-3",
+  "slug": "000003-fast-mlkem-mldsa",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000003-fast-mlkem-mldsa",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000004",
+  "title": "Fast FrodoKEM on x86-64 and Arm servers",
+  "slug": "000004-fast-frodokem",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000004-fast-frodokem",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000005",
+  "title": "Sylvanite, a two-message post-quantum OPRF",
+  "slug": "000005-pq-voprf",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000005-pq-voprf",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000006",
+  "title": "Threshold signing and a security proof for FAEST",
+  "slug": "000006-faest",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000006-faest",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000007",
+  "title": "ML-DSA with a security proof on the machine code",
+  "slug": "000007-verified-ml-dsa",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000007-verified-ml-dsa",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000008",
+  "title": "Threshold signatures under the verifiers of MQOM and SDitH",
+  "slug": "000008-threshold-mpc-in-the-head",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000008-threshold-mpc-in-the-head",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000009",
+  "title": "Password-protected secret sharing from a hash function",
+  "slug": "000009-hash-based-ppss",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000009-hash-based-ppss",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000010",
+  "title": "A framework for threshold protocols with linear openings",
+  "slug": "000010-single-framework",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000010-single-framework",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000011",
+  "title": "Notes on a design for a Bitcoin cryptography upgrade",
+  "slug": "000011-bitcoin-upgrade",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000012",
+  "title": "Exploring post-quantum cryptography through Zcash",
+  "slug": "000012-pq-zcash",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000012-pq-zcash",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000013",
+  "title": "VRFs from hashes, ciphers and module-LWE",
+  "slug": "000013-pq-vrf",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000013-pq-vrf",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000014",
+  "title": "Cryptographic standards in Lean, clause by clause",
+  "slug": "000014-standards",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000014-standards",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000015",
+  "title": "A model of x86-64 and AArch64 for cryptographic code",
+  "slug": "000015-processor-model",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000015-processor-model",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000016",
+  "title": "Fast hash to group for P-384 and P-521",
+  "slug": "000016-fast-hash-to-group-p384-p521",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000016-fast-hash-to-group-p384-p521",
+  "category": "applied",
+  "category_label": "Applied PQC & verified implementation",
+  "relevance": "Direct",
+  "extraordinary": false
+ },
+ {
+  "id": "000017",
+  "title": "Notes on public-key encryption, cryptography and complexity (index)",
+  "slug": "000017-index-of-encryption-and-complexity-notes",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000017-index-of-encryption-and-complexity-notes",
+  "category": "guide",
+  "category_label": "Index & reading guide",
+  "relevance": "Guide",
+  "extraordinary": false
+ },
+ {
+  "id": "000018",
+  "title": "Public-key encryption from three XORs and an AND gate",
+  "slug": "000018-pke-from-three-xors",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000018-pke-from-three-xors",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000019",
+  "title": "Walking Out of Minicrypt",
+  "slug": "000019-walking-out-of-minicrypt",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000019-walking-out-of-minicrypt",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000020",
+  "title": "Unconditional fine-grained public-key encryption",
+  "slug": "000020-unconditional-pke",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000020-unconditional-pke",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000021",
+  "title": "ShannonKEM: key encapsulation from decoding a random code",
+  "slug": "000021-shannonkem-from-random-codes",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000021-shannonkem-from-random-codes",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000022",
+  "title": "Obfuscation from LPN alone",
+  "slug": "000022-io-from-lpn",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000022-io-from-lpn",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000023",
+  "title": "Public-key encryption from shallow block ciphers",
+  "slug": "000023-pke-from-shallow-ciphers",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000023-pke-from-shallow-ciphers",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000024",
+  "title": "EitherKEM: key encapsulation from decoding or LWE",
+  "slug": "000024-eitherkem-decoding-or-lwe",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000024-eitherkem-decoding-or-lwe",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000025",
+  "title": "Key encapsulation from constant-noise LPN and syndrome decoding",
+  "slug": "000025-kem-from-constant-noise-lpn",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000025-kem-from-constant-noise-lpn",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000026",
+  "title": "eKEX: key exchange from plain code equivalence",
+  "slug": "000026-ekex-from-code-equivalence",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000026-ekex-from-code-equivalence",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000027",
+  "title": "eKEX against attackers with memory",
+  "slug": "000027-ekex-against-memory-attackers",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000027-ekex-against-memory-attackers",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000028",
+  "title": "eKEM: key encapsulation from code equivalence with fixed coordinates",
+  "slug": "000028-ekem-from-code-equivalence",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000028-ekem-from-code-equivalence",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000029",
+  "title": "Public-key encryption from noisy 3-XOR at constant noise",
+  "slug": "000029-pke-from-noisy-3xor",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000029-pke-from-noisy-3xor",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000030",
+  "title": "Leveled fully homomorphic encryption from sparse LPN",
+  "slug": "000030-fhe-from-sparse-lpn",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000030-fhe-from-sparse-lpn",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000031",
+  "title": "Public-key encryption from Goldreich's function without polynomial stretch",
+  "slug": "000031-pke-from-near-linear-goldreich",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000031-pke-from-near-linear-goldreich",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000032",
+  "title": "Encryption from linearly many noisy three-term equations",
+  "slug": "000032-pke-from-linearly-many-equations",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000032-pke-from-linearly-many-equations",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000033",
+  "title": "Public-key encryption from an obfuscator smaller than the truth table",
+  "slug": "000033-pke-from-small-obfuscator",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000033-pke-from-small-obfuscator",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000034",
+  "title": "Three XORs without advice",
+  "slug": "000034-pke-from-three-xors-uniform",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000034-pke-from-three-xors-uniform",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000035",
+  "title": "One-way means pseudorandom for sparse LPN and Goldreich's function",
+  "slug": "000035-sparse-lpn-search-to-decision",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000035-sparse-lpn-search-to-decision",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000036",
+  "title": "Goldreich's generator from sparse LPN",
+  "slug": "000036-goldreich-from-sparse-lpn",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000036-goldreich-from-sparse-lpn",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000037",
+  "title": "Neither dual distance nor expansion makes noisy 3-XOR hard",
+  "slug": "000037-dual-distance-not-sufficient",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000037-dual-distance-not-sufficient",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000038",
+  "title": "Public-key encryption from key recovery for an ordinary cipher",
+  "slug": "000038-pke-from-spn-key-recovery",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000038-pke-from-spn-key-recovery",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000039",
+  "title": "A shallow cipher that can encrypt its own key gives public-key encryption",
+  "slug": "000039-pke-from-circular-shallow-cipher",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000039-pke-from-circular-shallow-cipher",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000040",
+  "title": "Public-key encryption from CBC-MAC with a secret S-box",
+  "slug": "000040-pke-from-secret-sbox-cbc-mac",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000040-pke-from-secret-sbox-cbc-mac",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000041",
+  "title": "Public-key encryption from any number of rounds of secret S-boxes",
+  "slug": "000041-pke-from-many-sbox-rounds",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000041-pke-from-many-sbox-rounds",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000042",
+  "title": "Public-key encryption from the mod-2/mod-3 function",
+  "slug": "000042-pke-from-mod2-mod3-prf",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000042-pke-from-mod2-mod3-prf",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000043",
+  "title": "Variable-density LPN implies public-key encryption",
+  "slug": "000043-pke-from-variable-density-lpn",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000043-pke-from-variable-density-lpn",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000044",
+  "title": "A block cipher whose security makes random codes hard to decode",
+  "slug": "000044-decoding-hardness-from-a-cipher",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000044-decoding-hardness-from-a-cipher",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000045",
+  "title": "White-box key hiding under leakage implies public-key encryption",
+  "slug": "000045-pke-from-white-box-key-hiding",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000045-pke-from-white-box-key-hiding",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000046",
+  "title": "Recognizing equivalent codes is as hard as finding the equivalence",
+  "slug": "000046-code-equivalence-search-to-decision",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000046-code-equivalence-search-to-decision",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000047",
+  "title": "Key agreement from any one hard code",
+  "slug": "000047-key-agreement-from-any-code",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000047-key-agreement-from-any-code",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000048",
+  "title": "Key agreement from tensor isomorphism",
+  "slug": "000048-key-agreement-from-tensor-isomorphism",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000048-key-agreement-from-tensor-isomorphism",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000049",
+  "title": "Public-key encryption from code equivalence over large fields",
+  "slug": "000049-pke-from-code-equivalence",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000049-pke-from-code-equivalence",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000050",
+  "title": "Key agreement from a cipher whose keys compose like permutations",
+  "slug": "000050-key-agreement-from-composable-keys",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000050-key-agreement-from-composable-keys",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000051",
+  "title": "Key agreement from any exponentially quantum-hard action of the symmetric group",
+  "slug": "000051-key-agreement-from-symmetric-actions",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000051-key-agreement-from-symmetric-actions",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000052",
+  "title": "A one-way group action is not enough for key agreement",
+  "slug": "000052-one-way-actions-not-enough",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000052-one-way-actions-not-enough",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000053",
+  "title": "Public-key encryption from LPN beyond Alekhnovich's barrier",
+  "slug": "000053-pke-from-lpn-beyond-alekhnovich",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000053-pke-from-lpn-beyond-alekhnovich",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000054",
+  "title": "Finding a Nash equilibrium is hard if LPN is",
+  "slug": "000054-nash-hardness-from-lpn",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000054-nash-hardness-from-lpn",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000055",
+  "title": "LPN implies LWE with a small modulus",
+  "slug": "000055-lpn-to-lwe",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000055-lpn-to-lwe",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000056",
+  "title": "Hard decoding implies high-noise LWE",
+  "slug": "000056-decoding-to-lwe",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000056-decoding-to-lwe",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000057",
+  "title": "One very hard code makes random codes hard",
+  "slug": "000057-one-hard-code-suffices",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000057-one-hard-code-suffices",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000058",
+  "title": "MinRank implies LPN",
+  "slug": "000058-minrank-to-lpn",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000058-minrank-to-lpn",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000059",
+  "title": "Making one LWE instance look like many",
+  "slug": "000059-lwe-kem-from-one-instance",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000059-lwe-kem-from-one-instance",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000060",
+  "title": "A quantum search-to-decision reduction for decoding without the quadratic loss",
+  "slug": "000060-quantum-decoding-search-to-decision",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000060-quantum-decoding-search-to-decision",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000061",
+  "title": "Search to decision for low-noise ring-LPN",
+  "slug": "000061-ring-lpn-search-to-decision",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000061-ring-lpn-search-to-decision",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000062",
+  "title": "Rounding costs one unknown",
+  "slug": "000062-lwr-from-lwe",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000062-lwr-from-lwe",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000063",
+  "title": "A toolkit of reductions from LPN and LWE",
+  "slug": "000063-lpn-lwe-reduction-toolkit",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000063-lpn-lwe-reduction-toolkit",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000064",
+  "title": "Key agreement from planted clique",
+  "slug": "000064-key-agreement-from-planted-clique",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000064-key-agreement-from-planted-clique",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000065",
+  "title": "Public-key encryption from planted XOR",
+  "slug": "000065-pke-from-planted-xor",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000065-pke-from-planted-xor",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000066",
+  "title": "Public-key encryption from number partitioning",
+  "slug": "000066-pke-from-number-partitioning",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000066-pke-from-number-partitioning",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000067",
+  "title": "Oil and vinegar implies public-key encryption",
+  "slug": "000067-pke-from-oil-and-vinegar",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000067-pke-from-oil-and-vinegar",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000068",
+  "title": "Encryption from plain MinRank, at any rank",
+  "slug": "000068-pke-from-plain-minrank",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000068-pke-from-plain-minrank",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000069",
+  "title": "LPN from decoding a worst-case code",
+  "slug": "000069-lpn-from-worst-case-decoding",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000069-lpn-from-worst-case-decoding",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000070",
+  "title": "Public-key encryption from sparse LPN with a worst-case matrix",
+  "slug": "000070-pke-from-worst-case-sparse-lpn",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000070-pke-from-worst-case-sparse-lpn",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000071",
+  "title": "Public-key encryption from worst-case lattice decoding with a sublinear gap",
+  "slug": "000071-pke-from-sublinear-gap-bdd",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000071-pke-from-sublinear-gap-bdd",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000072",
+  "title": "Public-key encryption from worst-case code equivalence",
+  "slug": "000072-pke-from-worst-case-equivalence",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000072-pke-from-worst-case-equivalence",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000073",
+  "title": "Public-key encryption if DNF is hard to learn",
+  "slug": "000073-pke-from-dnf-learning-hardness",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000073-pke-from-dnf-learning-hardness",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000074",
+  "title": "Public-key encryption if random 3-SAT is hard to refute",
+  "slug": "000074-pke-from-3sat-refutation",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000074-pke-from-3sat-refutation",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000075",
+  "title": "Public keys from worst-case circuit minimization",
+  "slug": "000075-pke-from-worst-case-mcsp",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000075-pke-from-worst-case-mcsp",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000076",
+  "title": "Merkle's puzzles from worst-case 3SUM and shortest paths",
+  "slug": "000076-merkle-puzzles-from-3sum-apsp",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000076-merkle-puzzles-from-3sum-apsp",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000077",
+  "title": "Key agreement from finding a triangle",
+  "slug": "000077-key-agreement-from-triangle-detection",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000077-key-agreement-from-triangle-detection",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000078",
+  "title": "Key agreement against logarithmic depth, from NC ≠ NC¹",
+  "slug": "000078-key-agreement-against-log-depth",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000078-key-agreement-against-log-depth",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000079",
+  "title": "A one-way function from worst-case Max-Cut",
+  "slug": "000079-owf-from-worst-case-max-cut",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000079-owf-from-worst-case-max-cut",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000080",
+  "title": "Shorten any balanced code and it becomes random",
+  "slug": "000080-shortened-codes-become-random",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000080-shortened-codes-become-random",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000081",
+  "title": "Merkle's quadratic gap survives quantum computers",
+  "slug": "000081-quantum-secure-merkle-puzzles",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000081-quantum-secure-merkle-puzzles",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000082",
+  "title": "Key agreement from a hash, if the eavesdropper has no room to sort",
+  "slug": "000082-key-agreement-vs-small-memory",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000082-key-agreement-vs-small-memory",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000083",
+  "title": "Merkle's puzzles are optimal for ideal ciphers too",
+  "slug": "000083-merkle-optimal-ideal-cipher",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000083-merkle-optimal-ideal-cipher",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000084",
+  "title": "Merkle's public key is nearly as short as possible",
+  "slug": "000084-merkle-public-key-near-optimal",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000084-merkle-public-key-near-optimal",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000085",
+  "title": "No black-box key agreement from garbled circuits",
+  "slug": "000085-no-key-agreement-from-garbling",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000085-no-key-agreement-from-garbling",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000086",
+  "title": "Impagliazzo–Rudich holds with one quantum party",
+  "slug": "000086-impagliazzo-rudich-one-quantum-party",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000086-impagliazzo-rudich-one-quantum-party",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000087",
+  "title": "Public-key encryption from a random oracle needs a quantum public key",
+  "slug": "000087-pke-from-ro-needs-quantum-key",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000087-pke-from-ro-needs-quantum-key",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000088",
+  "title": "Unconditional key agreement at a concrete size",
+  "slug": "000088-unconditional-key-agreement-concrete",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000088-unconditional-key-agreement-concrete",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000089",
+  "title": "Unconditional public-key encryption in constant depth",
+  "slug": "000089-unconditional-pke-constant-depth",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000089-unconditional-pke-constant-depth",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000090",
+  "title": "Which public-key designs get broken",
+  "slug": "000090-broken-pke-designs",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000090-broken-pke-designs",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000091",
+  "title": "Would we see a break coming? Errors in the role of rounds",
+  "slug": "000091-monotone-attacks-early-warning",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000091-monotone-attacks-early-warning",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000092",
+  "title": "Why encryption from random codes is so large",
+  "slug": "000092-alekhnovich-kem-size-lower-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000092-alekhnovich-kem-size-lower-bound",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000093",
+  "title": "No early degree falls in heavily overdetermined random systems over F₂",
+  "slug": "000093-no-early-degree-falls",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000093-no-early-degree-falls",
+  "category": "foundations",
+  "category_label": "What public-key encryption needs",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000094",
+  "title": "The sponge is a random oracle up to the quantum collision attack",
+  "slug": "000094-sponge-quantum-indifferentiable",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000094-sponge-quantum-indifferentiable",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000095",
+  "title": "Fast quantum collision finding needs memory",
+  "slug": "000095-quantum-collisions-need-memory",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000095-quantum-collisions-need-memory",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000096",
+  "title": "Over a prime field, Shamir's scheme survives a leak from every share",
+  "slug": "000096-shamir-prime-field-leakage-resilient",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000096-shamir-prime-field-leakage-resilient",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000097",
+  "title": "Shallow pseudorandom functions from LPN, by a weighted vote",
+  "slug": "000097-shallow-prf-from-lpn",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000097-shallow-prf-from-lpn",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000098",
+  "title": "The sum of two public permutations is a random function, to almost 2n queries",
+  "slug": "000098-sum-of-permutations-indifferentiable",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000098-sum-of-permutations-indifferentiable",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000099",
+  "title": "The XOR of two backdoored random oracles is a secure hash function",
+  "slug": "000099-xor-backdoored-oracles-secure",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000099-xor-backdoored-oracles-secure",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000100",
+  "title": "Precomputation and short hash collisions: much of the STB conjecture",
+  "slug": "000100-short-collisions-stb-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000100-short-collisions-stb-bound",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000101",
+  "title": "Quantum and precomputation speed-ups for hash collisions do not multiply",
+  "slug": "000101-quantum-advice-collision-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000101-quantum-advice-collision-bound",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000102",
+  "title": "With advice, random functions are harder to invert than permutations",
+  "slug": "000102-functions-harder-than-permutations",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000102-functions-harder-than-permutations",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000103",
+  "title": "One-way to hiding with constant loss",
+  "slug": "000103-o2h-constant-loss",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000103-o2h-constant-loss",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000104",
+  "title": "Six Feistel rounds make an ideal cipher",
+  "slug": "000104-six-round-feistel-ideal-cipher",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000104-six-round-feistel-ideal-cipher",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000105",
+  "title": "A sharper bound for six Luby–Rackoff rounds, without mirror theory",
+  "slug": "000105-six-round-luby-rackoff-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000105-six-round-luby-rackoff-bound",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000106",
+  "title": "One key suffices for key-alternating ciphers",
+  "slug": "000106-single-key-alternating-cipher",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000106-single-key-alternating-cipher",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000107",
+  "title": "Tweakable ciphers in half the rounds",
+  "slug": "000107-tweakable-spn-half-rounds",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000107-tweakable-spn-half-rounds",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000108",
+  "title": "A short proof of Patarin's mirror theorem",
+  "slug": "000108-short-proof-mirror-theorem",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000108-short-proof-mirror-theorem",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000109",
+  "title": "Random oracles and ideal ciphers are equivalent against quantum attackers",
+  "slug": "000109-quantum-feistel-ideal-cipher",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000109-quantum-feistel-ideal-cipher",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000110",
+  "title": "One more round makes Luby–Rackoff and Even–Mansour quantum-secure",
+  "slug": "000110-quantum-secure-luby-rackoff",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000110-quantum-secure-luby-rackoff",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000111",
+  "title": "Grover's search is almost optimal against iterated Even–Mansour",
+  "slug": "000111-even-mansour-grover-optimal",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000111-even-mansour-grover-optimal",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000112",
+  "title": "Feistel networks resist quantum queries far beyond the birthday bound",
+  "slug": "000112-quantum-feistel-beyond-birthday",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000112-quantum-feistel-beyond-birthday",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000113",
+  "title": "AES with independent round keys is almost t-wise independent",
+  "slug": "000113-aes-like-t-wise-independence",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000113-aes-like-t-wise-independence",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000114",
+  "title": "t-wise independence in O(t) rounds",
+  "slug": "000114-t-wise-independence-linear-rounds",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000114-t-wise-independence-linear-rounds",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000115",
+  "title": "Random reversible circuits have spectral gap Θ(1/n)",
+  "slug": "000115-reversible-circuits-spectral-gap",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000115-reversible-circuits-spectral-gap",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000116",
+  "title": "A substitution-permutation network with a security proof from LPN",
+  "slug": "000116-spn-prp-from-lpn",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000116-spn-prp-from-lpn",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000117",
+  "title": "Two weak make one strong, against quantum queries",
+  "slug": "000117-two-weak-make-one-strong",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000117-two-weak-make-one-strong",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000118",
+  "title": "Secret sharing needs superlinear shares",
+  "slug": "000118-secret-sharing-superlinear-shares",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000118-secret-sharing-superlinear-shares",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000119",
+  "title": "Low-degree dealers need exponential shares",
+  "slug": "000119-low-degree-dealers-exponential-shares",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000119-low-degree-dealers-exponential-shares",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000120",
+  "title": "Almost every access structure is cheap for long secrets",
+  "slug": "000120-long-secrets-cheap-sharing",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000120-long-secrets-cheap-sharing",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000121",
+  "title": "Perfect randomized encodings beyond logarithmic depth",
+  "slug": "000121-perfect-encodings-beyond-log-depth",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000121-perfect-encodings-beyond-log-depth",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000122",
+  "title": "A cheap private protocol would compress its function",
+  "slug": "000122-private-computation-lower-bounds",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000122-private-computation-lower-bounds",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000123",
+  "title": "Two oblivious transfers cannot be combined as black boxes",
+  "slug": "000123-no-black-box-ot-combiners",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000123-no-black-box-ot-combiners",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000124",
+  "title": "Without oblivious transfer, Bob knows what Alice has learned",
+  "slug": "000124-ot-or-bob-estimates-alice",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000124-ot-or-bob-estimates-alice",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000125",
+  "title": "Nontrivial secure function evaluation need not imply oblivious transfer, relative to an oracle",
+  "slug": "000125-sfe-without-ot-oracle",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000125-sfe-without-ot-oracle",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000126",
+  "title": "When does a random oracle help two-party computation?",
+  "slug": "000126-random-oracle-two-party-computation",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000126-random-oracle-two-party-computation",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000127",
+  "title": "A block cipher whose key can hide any swap",
+  "slug": "000127-permutable-prp-from-owf",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000127-permutable-prp-from-owf",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000128",
+  "title": "Lossy trapdoor functions from obfuscation and worst-case hardness",
+  "slug": "000128-lossy-tdf-from-io-szk",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000128-lossy-tdf-from-io-szk",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000129",
+  "title": "To lie, add one: fully deniable encryption with a short proof",
+  "slug": "000129-deniable-encryption-from-io",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000129-deniable-encryption-from-io",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000130",
+  "title": "One-way functions rule out approximate obfuscation",
+  "slug": "000130-no-approximate-vbb-obfuscation",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000130-no-approximate-vbb-obfuscation",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000131",
+  "title": "The black-box hypothesis is false under standard assumptions",
+  "slug": "000131-black-box-hypothesis-false",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000131-black-box-hypothesis-false",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000132",
+  "title": "Perfect correctness from subexponential security",
+  "slug": "000132-pke-perfect-correctness",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000132-pke-perfect-correctness",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000133",
+  "title": "Statistical Difference is in SZK for all constant thresholds",
+  "slug": "000133-statistical-difference-in-szk",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000133-statistical-difference-in-szk",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000134",
+  "title": "One-way functions can help key agreement",
+  "slug": "000134-owf-can-help-key-agreement",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000134-owf-can-help-key-agreement",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000135",
+  "title": "The depth of GGM is necessary for black-box pseudorandom functions",
+  "slug": "000135-ggm-depth-necessary",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000135-ggm-depth-necessary",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000136",
+  "title": "No black-box way to add a party to non-interactive key exchange",
+  "slug": "000136-nike-party-separation",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000136-nike-party-separation",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": false
+ },
+ {
+  "id": "000137",
+  "title": "Finding hash collisions is not NP-hard unless the polynomial hierarchy collapses",
+  "slug": "000137-collisions-unlikely-np-hard",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000137-collisions-unlikely-np-hard",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000138",
+  "title": "The general permuted codes conjecture is false",
+  "slug": "000138-permuted-codes-conjecture-false",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000138-permuted-codes-conjecture-false",
+  "category": "tools",
+  "category_label": "Proofs about the standard tools of cryptography",
+  "relevance": "Foundational",
+  "extraordinary": true
+ },
+ {
+  "id": "000139",
+  "title": "P does not have circuits of linear size",
+  "slug": "000139-p-needs-superlinear-circuits",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000139-p-needs-superlinear-circuits",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000140",
+  "title": "A proof of the Aaronson–Ambainis conjecture",
+  "slug": "000140-aaronson-ambainis-proof",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000140-aaronson-ambainis-proof",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000141",
+  "title": "A simple algorithm for all tractable finite-domain constraint satisfaction problems",
+  "slug": "000141-simple-tractable-csp-algorithm",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000141-simple-tractable-csp-algorithm",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000142",
+  "title": "No algorithm recognizes the 4-sphere",
+  "slug": "000142-four-sphere-recognition-undecidable",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000142-four-sphere-recognition-undecidable",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000143",
+  "title": "Sumset extractors need 5.23n gates",
+  "slug": "000143-beyond-five-n-gates",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000143-beyond-five-n-gates",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000144",
+  "title": "An explicit function that needs nearly 3n/2 AND gates",
+  "slug": "000144-multiplicative-complexity-lower-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000144-multiplicative-complexity-lower-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000145",
+  "title": "A superlinear lower bound for circuits with arbitrary gates",
+  "slug": "000145-arbitrary-gates-superlinear-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000145-arbitrary-gates-superlinear-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000146",
+  "title": "Inner product is hard for depth-two threshold circuits",
+  "slug": "000146-inner-product-depth-two-threshold",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000146-inner-product-depth-two-threshold",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000147",
+  "title": "How many threshold gates parity needs",
+  "slug": "000147-parity-threshold-circuit-size",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000147-parity-threshold-circuit-size",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000148",
+  "title": "Forrelation is not in AC0[p]",
+  "slug": "000148-forrelation-not-in-ac0p",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000148-forrelation-not-in-ac0p",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000149",
+  "title": "Inner product is not in AC⁰ of parities",
+  "slug": "000149-inner-product-not-in-ac0-parity",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000149-inner-product-not-in-ac0-parity",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000150",
+  "title": "Depth-three circuits beyond 2^√n",
+  "slug": "000150-depth-three-lower-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000150-depth-three-lower-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000151",
+  "title": "Majority needs superquadratic formulas",
+  "slug": "000151-majority-superquadratic-formulas",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000151-majority-superquadratic-formulas",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000152",
+  "title": "Tight forms of the KRW conjecture are false",
+  "slug": "000152-tight-krw-conjecture-false",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000152-tight-krw-conjecture-false",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000153",
+  "title": "Monotone circuits for perfect matching need size 2Ω(n)",
+  "slug": "000153-matching-monotone-exponential",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000153-matching-monotone-exponential",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000154",
+  "title": "Perfect matching has no small semidefinite program",
+  "slug": "000154-matching-no-small-sdp",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000154-matching-no-small-sdp",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000155",
+  "title": "Beyond Nechiporuk's bound for acyclic nondeterministic branching programs",
+  "slug": "000155-nondeterministic-bp-beyond-nechiporuk",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000155-nondeterministic-bp-beyond-nechiporuk",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000156",
+  "title": "MA has no circuits of fixed polynomial size",
+  "slug": "000156-ma-not-fixed-polynomial-size",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000156-ma-not-fixed-polynomial-size",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000157",
+  "title": "Rigid matrices with an NP oracle",
+  "slug": "000157-rigid-matrices-np-oracle",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000157-rigid-matrices-np-oracle",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000158",
+  "title": "Range avoidance with a Merlin–Arthur oracle",
+  "slug": "000158-range-avoidance-ma-oracle",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000158-range-avoidance-ma-oracle",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000159",
+  "title": "A barrier for rank methods against arithmetic circuits",
+  "slug": "000159-rank-method-barrier",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000159-rank-method-barrier",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000160",
+  "title": "Circuits of size t have depth about t3/4",
+  "slug": "000160-circuit-size-to-depth",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000160-circuit-size-to-depth",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000161",
+  "title": "Every shallow function is a short sum of products",
+  "slug": "000161-shallow-functions-sums-of-products",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000161-shallow-functions-sums-of-products",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000162",
+  "title": "Random-access time t fits in space about t2/3",
+  "slug": "000162-ram-time-in-less-space",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000162-ram-time-in-less-space",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000163",
+  "title": "SAT needs time n^1.9 in small space",
+  "slug": "000163-sat-time-space-lower-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000163-sat-time-space-lower-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000164",
+  "title": "A time-space lower bound of n log(n/S) for Boolean branching programs",
+  "slug": "000164-branching-program-time-space",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000164-branching-program-time-space",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000165",
+  "title": "Nondeterministic linear time beats deterministic linear time on word RAMs",
+  "slug": "000165-ram-nondeterministic-linear-time",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000165-ram-nondeterministic-linear-time",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000166",
+  "title": "A short proof of the Sakoda–Sipser conjecture",
+  "slug": "000166-sakoda-sipser-one-way-liveness",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000166-sakoda-sipser-one-way-liveness",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000167",
+  "title": "Choiceless polynomial time cannot solve linear equations",
+  "slug": "000167-choiceless-cannot-solve-equations",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000167-choiceless-cannot-solve-equations",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000168",
+  "title": "Finding the sink of a cube takes superpolynomially many queries",
+  "slug": "000168-unique-sink-query-lower-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000168-unique-sink-query-lower-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000169",
+  "title": "A superquadratic lower bound for Frege proofs",
+  "slug": "000169-frege-superquadratic-lower-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000169-frege-superquadratic-lower-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000170",
+  "title": "Counting modulo a prime gives no short proof of the pigeonhole principle",
+  "slug": "000170-frege-mod-p-pigeonhole",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000170-frege-mod-p-pigeonhole",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000171",
+  "title": "Random CNFs of logarithmic width are hard for bounded-depth Frege",
+  "slug": "000171-random-cnf-bounded-depth-frege",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000171-random-cnf-bounded-depth-frege",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000172",
+  "title": "Circuit lower bounds are hard to prove in bounded-depth Frege",
+  "slug": "000172-circuit-bounds-hard-in-frege",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000172-circuit-bounds-hard-in-frege",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000173",
+  "title": "One more level of depth can shorten a proof exponentially",
+  "slug": "000173-frege-depth-hierarchy",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000173-frege-depth-hierarchy",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000174",
+  "title": "Random 3-CNFs are hard for resolution over parities, up to nearly n² clauses",
+  "slug": "000174-random-3cnf-hard-for-res-parity",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000174-random-3cnf-hard-for-res-parity",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000175",
+  "title": "Resolution over parities has quasipolynomial interpolation",
+  "slug": "000175-res-parity-interpolation",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000175-res-parity-interpolation",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000176",
+  "title": "Lovász–Schrijver proofs need exponential length",
+  "slug": "000176-lovasz-schrijver-exponential-length",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000176-lovasz-schrijver-exponential-length",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000177",
+  "title": "Cutting planes need large coefficients",
+  "slug": "000177-cutting-planes-need-large-coefficients",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000177-cutting-planes-need-large-coefficients",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000178",
+  "title": "Graph isomorphism in time nO(log n)",
+  "slug": "000178-graph-isomorphism-n-log-n",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000178-graph-isomorphism-n-log-n",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000179",
+  "title": "Braid conjugacy in polynomial time",
+  "slug": "000179-braid-conjugacy-polynomial-time",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000179-braid-conjugacy-polynomial-time",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000180",
+  "title": "Conjugacy of mapping classes is equivalent to graph isomorphism",
+  "slug": "000180-mapping-class-conjugacy-gi-equivalent",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000180-mapping-class-conjugacy-gi-equivalent",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000181",
+  "title": "Conjugacy of shifts of finite type is decidable",
+  "slug": "000181-shift-conjugacy-decidable",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000181-shift-conjugacy-decidable",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000182",
+  "title": "Factoring polynomials over finite fields deterministically in time nO(log log n), under GRH",
+  "slug": "000182-polynomial-factoring-under-grh",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000182-polynomial-factoring-under-grh",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000183",
+  "title": "Counting cliques faster than one matrix product, if ω > 2",
+  "slug": "000183-clique-counting-beats-matrix-product",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000183-clique-counting-beats-matrix-product",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000184",
+  "title": "The PCP theorem by determinants",
+  "slug": "000184-pcp-by-determinants",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000184-pcp-by-determinants",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000185",
+  "title": "Minimum Bisection has no approximation scheme unless P = NP",
+  "slug": "000185-minimum-bisection-no-ptas",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000185-minimum-bisection-no-ptas",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000186",
+  "title": "Decoding within half the minimum distance is NP-hard",
+  "slug": "000186-decoding-np-hard",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000186-decoding-np-hard",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000187",
+  "title": "A worst-case to average-case reduction for 3SUM",
+  "slug": "000187-3sum-worst-to-average",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000187-3sum-worst-to-average",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000188",
+  "title": "From planted clique to tensor PCA and hypergraphs",
+  "slug": "000188-planted-clique-to-tensor-pca",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000188-planted-clique-to-tensor-pca",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000189",
+  "title": "Two relators are enough for undecidability",
+  "slug": "000189-two-relators-undecidable",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000189-two-relators-undecidable",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000190",
+  "title": "Subgroup membership is undecidable in a one-relator group and in braids on four strands",
+  "slug": "000190-one-relator-membership-undecidable",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000190-one-relator-membership-undecidable",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000191",
+  "title": "Mortality of 2×2 integer matrices is undecidable",
+  "slug": "000191-matrix-mortality-undecidable",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000191-matrix-mortality-undecidable",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000192",
+  "title": "Word equations with length constraints are undecidable",
+  "slug": "000192-word-equations-length-undecidable",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000192-word-equations-length-undecidable",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000193",
+  "title": "A hyperbolic group that is neither residually finite nor sofic",
+  "slug": "000193-non-sofic-hyperbolic-group",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000193-non-sofic-hyperbolic-group",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000194",
+  "title": "A counterexample to Wall's D(2) problem",
+  "slug": "000194-wall-d2-counterexample",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000194-wall-d2-counterexample",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000195",
+  "title": "Lück approximation fails in positive characteristic",
+  "slug": "000195-lueck-approximation-fails",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000195-lueck-approximation-fails",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000196",
+  "title": "The symmetric group has diameter exp(O(log³ n / log log n))",
+  "slug": "000196-symmetric-group-diameter",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000196-symmetric-group-diameter",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000197",
+  "title": "Two-source extractors with negligible error",
+  "slug": "000197-two-source-extractors-negligible-error",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000197-two-source-extractors-negligible-error",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000198",
+  "title": "Affine extractors with negligible error",
+  "slug": "000198-affine-extractors-negligible-error",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000198-affine-extractors-negligible-error",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000199",
+  "title": "The Ajtai–Linial coin flip is optimal",
+  "slug": "000199-ajtai-linial-optimal",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000199-ajtai-linial-optimal",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000200",
+  "title": "Against adaptive corruptions, no coin flip beats majority by much",
+  "slug": "000200-adaptive-coin-flipping-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000200-adaptive-coin-flipping-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000201",
+  "title": "The limit of Delsarte's linear program, and why binary codes fall short of it",
+  "slug": "000201-delsarte-lp-limit",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000201-delsarte-lp-limit",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000202",
+  "title": "Random linear codes have optimal list size and alphabet size at once",
+  "slug": "000202-random-codes-optimal-list-decoding",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000202-random-codes-optimal-list-decoding",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000203",
+  "title": "Tanner codes of constant rate from local codes of low rate",
+  "slug": "000203-tanner-codes-constant-rate",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000203-tanner-codes-constant-rate",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000204",
+  "title": "Locally testable codes with logarithmic redundancy",
+  "slug": "000204-testable-codes-log-redundancy",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000204-testable-codes-log-redundancy",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000205",
+  "title": "Reed–Muller codes are optimal for three-query local correction",
+  "slug": "000205-three-query-lcc-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000205-three-query-lcc-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000206",
+  "title": "Linear locally decodable codes over the reals have superpolynomial length",
+  "slug": "000206-real-ldc-superpolynomial-length",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000206-real-ldc-superpolynomial-length",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000207",
+  "title": "How well can a polynomial modulo 2 count modulo 3?",
+  "slug": "000207-mod-three-correlation-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000207-mod-three-correlation-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000208",
+  "title": "Fourier growth of polynomials, from stability conditions",
+  "slug": "000208-polynomial-fourier-growth",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000208-polynomial-fourier-growth",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000209",
+  "title": "The probabilistic degree of OR over the reals is logarithmic",
+  "slug": "000209-or-probabilistic-degree-real",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000209-or-probabilistic-degree-real",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000210",
+  "title": "A polynomial inverse theorem for the Gowers U⁴ norm",
+  "slug": "000210-gowers-u4-polynomial-inverse",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000210-gowers-u4-polynomial-inverse",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000211",
+  "title": "Partition rank is linear in analytic rank",
+  "slug": "000211-partition-rank-vs-analytic-rank",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000211-partition-rank-vs-analytic-rank",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000212",
+  "title": "Fröberg's series is a lower bound in every degree",
+  "slug": "000212-weak-froberg-conjecture",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000212-weak-froberg-conjecture",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000213",
+  "title": "A proof of the additive basis conjecture",
+  "slug": "000213-additive-basis-conjecture-proof",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000213-additive-basis-conjecture-proof",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000214",
+  "title": "Nonzero permanents and the List 1-2-3 Conjecture",
+  "slug": "000214-list-1-2-3-conjecture",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000214-list-1-2-3-conjecture",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000215",
+  "title": "Flows and orientations from electrical networks",
+  "slug": "000215-modulo-orientations-from-networks",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000215-modulo-orientations-from-networks",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000216",
+  "title": "The tree is the worst case: bisecting cubic graphs",
+  "slug": "000216-cubic-bisection-tree-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000216-cubic-bisection-tree-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000217",
+  "title": "Slicing every edge of the hypercube takes nearly n hyperplanes",
+  "slug": "000217-hypercube-slicing-lower-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000217-hypercube-slicing-lower-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000218",
+  "title": "The smallest essential cover of the cube",
+  "slug": "000218-cube-essential-cover-size",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000218-cube-essential-cover-size",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000219",
+  "title": "Polyhedra have diameter nO(√log d)",
+  "slug": "000219-polyhedron-diameter-bound",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000219-polyhedron-diameter-bound",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000220",
+  "title": "An inequality for quantum entropy beyond strong subadditivity",
+  "slug": "000220-quantum-entropy-new-inequality",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000220-quantum-entropy-new-inequality",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": true
+ },
+ {
+  "id": "000221",
+  "title": "Quantum queries to a random oracle give an eavesdropper only a polynomial speedup",
+  "slug": "000221-quantum-oracle-polynomial-speedup",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000221-quantum-oracle-polynomial-speedup",
+  "category": "complexity",
+  "category_label": "What is hard to compute, and what is not",
+  "relevance": "Contextual",
+  "extraordinary": false
+ },
+ {
+  "id": "000222",
+  "title": "Security games against VCVio",
+  "slug": "000222-security-games-against-vcvio",
+  "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000222-security-games-against-vcvio",
+  "category": "formal",
+  "category_label": "Formal-methods bridge (VCVio)",
+  "relevance": "Foundational",
+  "extraordinary": false
+ }
+]

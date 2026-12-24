@@ -108,6 +108,12 @@ permalink: /research/
     {% endfor %}
   </div>
 
+  <h2 id="briefings-heading" style="margin-top:3rem;">Research Briefings</h2>
+  <ul>
+    <li><a href="/news/2026-11-30-anthropic-galactic-quantum-algorithms-lattices/">SEACheck and Lunara (2026)</a>: validity assessment and response to Anthropic's November 2026 quantum-algorithms lattice release.</li>
+    <li><a href="/anthropic-crypto-notes/">Anthropic's Crypto-Notes, Classified (2026)</a>: our reading guide to Anthropic's 222 rough cryptography notes (000001–000222) — classified by theme and QTL relevance, with curated highlights, extraordinary-claim flags, and verification caveats.</li>
+  </ul>
+
   <div class="research-cta">
     <a href="/contact/" class="hero-button">Discuss a Research Collaboration</a>
   </div>
