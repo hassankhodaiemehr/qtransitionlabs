@@ -22,6 +22,7 @@ permalink: /services/
 <p class="services-intro reveal-target">
   From cryptographic discovery to phased migration and quantum‑safe architecture—we help organizations
   move from awareness to execution with NIST‑aligned, operationally grounded programs.
+  <a href="{{ '/#films' | relative_url }}">See the films on the homepage</a>.
 </p>
 
 <div class="services-stats reveal-target">

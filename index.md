@@ -9,6 +9,20 @@ script: /assets/js/home.js
 
 <div class="hero hero--ibm">
   <div class="hero-bg-layer" aria-hidden="true">
+    <video
+      class="hero-film site-film"
+      autoplay
+      muted
+      loop
+      playsinline
+      disablepictureinpicture
+      controlslist="nodownload nofullscreen noremoteplayback"
+      preload="auto"
+      poster="{{ '/assets/img/homepage-hero-poster.jpg' | relative_url }}"
+    >
+      <source src="{{ '/assets/video/homepage-hero.mp4' | relative_url }}" type="video/mp4">
+    </video>
+    <div class="hero-film-shade"></div>
     <div class="hero-quantum-field">
       <div class="hero-lattice"></div>
       <div class="hero-aurora"></div>
@@ -381,6 +395,52 @@ script: /assets/js/home.js
         <span class="home-metric__value" data-count="6">6</span>
         <span class="home-metric__label">Core service lines</span>
       </div>
+    </div>
+  </section>
+
+  <section class="film-scene" id="films" aria-labelledby="film-archive-heading">
+    <video
+      class="site-film film-scene__video"
+      autoplay
+      muted
+      loop
+      playsinline
+      disablepictureinpicture
+      controlslist="nodownload nofullscreen noremoteplayback"
+      preload="metadata"
+      poster="{{ '/assets/img/film-archive-poster.jpg' | relative_url }}"
+      aria-hidden="true"
+    >
+      <source src="{{ '/assets/video/film-archive.mp4' | relative_url }}" type="video/mp4">
+    </video>
+    <div class="film-scene__shade" aria-hidden="true"></div>
+    <div class="film-scene__copy reveal-target">
+      <p class="film-scene__eyebrow">The threat already in motion</p>
+      <h2 id="film-archive-heading">Copied today. Opened later.</h2>
+      <p>Encrypted traffic can be archived now and decrypted when a capable quantum computer arrives. Long-lived records are already inside that window.</p>
+    </div>
+  </section>
+
+  <section class="film-scene film-scene--lattice" aria-labelledby="film-lattice-heading">
+    <video
+      class="site-film film-scene__video"
+      autoplay
+      muted
+      loop
+      playsinline
+      disablepictureinpicture
+      controlslist="nodownload nofullscreen noremoteplayback"
+      preload="metadata"
+      poster="{{ '/assets/img/film-lattice-poster.jpg' | relative_url }}"
+      aria-hidden="true"
+    >
+      <source src="{{ '/assets/video/film-lattice.mp4' | relative_url }}" type="video/mp4">
+    </video>
+    <div class="film-scene__shade" aria-hidden="true"></div>
+    <div class="film-scene__copy reveal-target">
+      <p class="film-scene__eyebrow">The migration</p>
+      <h2 id="film-lattice-heading">From scattered keys to a deliberate design.</h2>
+      <p>Post-quantum readiness is a change of structure: inventory what is exposed, then move systems onto cryptography built to last.</p>
     </div>
   </section>
 

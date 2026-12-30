@@ -34,6 +34,122 @@
   overflow: hidden;
 }
 
+.hero-film,
+.film-scene__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.hero-film {
+  opacity: 0.92;
+}
+
+.hero-film-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(2, 6, 23, 0.72) 0%, rgba(2, 6, 23, 0.28) 48%, rgba(2, 6, 23, 0.18) 100%),
+    linear-gradient(180deg, rgba(2, 6, 23, 0.28) 0%, rgba(2, 6, 23, 0.08) 46%, rgba(2, 6, 23, 0.55) 100%);
+}
+
+.site-film.is-still {
+  display: none;
+}
+
+.hero:has(.hero-film) .hero-lattice,
+.hero:has(.hero-film) .hero-aurora {
+  opacity: 0.16;
+}
+
+.site-film::-webkit-media-controls,
+.site-film::-webkit-media-controls-enclosure,
+.site-film::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.film-scene {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 78vh;
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  overflow: hidden;
+  color: #ffffff;
+  background: #020617 center / cover no-repeat;
+}
+
+.film-scene--lattice {
+  background-image: url("/assets/img/film-lattice-poster.jpg");
+}
+
+.film-scene:not(.film-scene--lattice) {
+  background-image: url("/assets/img/film-archive-poster.jpg");
+}
+
+.film-scene__shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(2, 6, 23, 0.78) 0%, rgba(2, 6, 23, 0.28) 55%, rgba(2, 6, 23, 0.12) 100%),
+    linear-gradient(180deg, rgba(2, 6, 23, 0.18) 0%, rgba(2, 6, 23, 0.62) 100%);
+}
+
+.film-scene__copy {
+  position: relative;
+  z-index: 2;
+  max-width: 36rem;
+  padding: 4.5rem 1.5rem 3.25rem;
+}
+
+.film-scene__eyebrow {
+  margin: 0 0 0.7rem;
+  color: #93c5fd;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.film-scene__copy h2 {
+  margin: 0 0 0.85rem;
+  color: #ffffff;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  line-height: 1.12;
+  font-weight: 600;
+}
+
+.film-scene__copy p {
+  margin: 0;
+  color: #e2e8f0;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+@media (min-width: 768px) {
+  .film-scene__copy {
+    padding: 5.5rem 3.5rem 4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-film {
+    display: none;
+  }
+
+  .hero-bg-layer {
+    background: #020617 url("/assets/img/homepage-hero-poster.jpg") center / cover no-repeat;
+  }
+}
+
 .hero-quantum-field {
   position: absolute;
   inset: 0;

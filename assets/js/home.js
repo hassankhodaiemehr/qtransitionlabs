@@ -1,8 +1,35 @@
 (function () {
+  initHeroFilm();
   initHomeCounters();
   initPolicySignalPanel();
   initOrbitalReadout();
 })();
+
+function initHeroFilm() {
+  var videos = document.querySelectorAll('.site-film');
+  if (!videos.length) return;
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function sync() {
+    videos.forEach(function (video) {
+      video.controls = false;
+      video.removeAttribute('controls');
+      if (reduce.matches) {
+        video.pause();
+        video.classList.add('is-still');
+        return;
+      }
+      video.classList.remove('is-still');
+      var play = video.play();
+      if (play && typeof play.catch === 'function') play.catch(function () {});
+    });
+  }
+
+  sync();
+  if (typeof reduce.addEventListener === 'function') {
+    reduce.addEventListener('change', sync);
+  }
+}
 
 function initOrbitalReadout() {
   var root = document.getElementById('hero-orbital-readout');
