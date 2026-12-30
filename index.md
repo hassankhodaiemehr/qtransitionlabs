@@ -684,19 +684,51 @@ script: /assets/js/home.js
     <div class="section-title reveal-target" id="home-news-heading">Latest Signals</div>
     <p class="section-subtitle reveal-target">Policy, standards, and industry developments shaping the quantum transition.</p>
 
-    <div class="home-news-grid">
-      {% assign latest_news = site.news | sort: 'date' | reverse | limit: 3 %}
-      {% for item in latest_news %}
-      <article class="home-news-card reveal-target">
-        {% if item.category %}
-        <span class="home-news-card__cat">{{ item.category }}</span>
-        {% endif %}
-        <time class="home-news-card__date" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %d, %Y' }}</time>
-        <h3 class="home-news-card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
-        <p class="home-news-card__excerpt">{{ item.excerpt | truncate: 120 }}</p>
-        <a href="{{ item.url | relative_url }}" class="home-news-card__link">Read analysis</a>
-      </article>
-      {% endfor %}
+    {% assign signal_items = site.news | sort: 'date' | reverse %}
+    <div class="home-briefing">
+      <div class="home-briefing__bar reveal-target">
+        <p class="home-briefing__note"><span class="home-briefing__pulse" aria-hidden="true"></span>Newest from the QTL desk</p>
+        <span class="home-briefing__count">{{ site.news | size }} briefings in the archive</span>
+      </div>
+
+      <div class="home-briefing__board">
+        {% for item in signal_items limit: 1 %}
+        <article class="home-briefing-lead reveal-target">
+          <div class="home-briefing-lead__meta">
+            <span class="home-briefing-kicker">Lead signal</span>
+            {% if item.category %}
+            <span class="home-briefing-cat" data-category="{{ item.category | downcase }}">{{ item.category }}</span>
+            {% endif %}
+            {% if item.source_name %}
+            <span class="home-briefing-source">{{ item.source_name }}</span>
+            {% endif %}
+            <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %d, %Y' }}</time>
+          </div>
+          <h3 class="home-briefing-lead__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+          <p class="home-briefing-lead__excerpt">{{ item.excerpt | strip_html | truncate: 220 }}</p>
+          <a href="{{ item.url | relative_url }}" class="home-briefing-lead__cta">Read the briefing</a>
+        </article>
+        {% endfor %}
+
+        <ol class="home-briefing-rail" aria-label="More recent signals">
+          {% for item in signal_items limit: 5 offset: 1 %}
+          <li class="reveal-target">
+            <a class="home-briefing-row" href="{{ item.url | relative_url }}">
+              <time class="home-briefing-row__date" datetime="{{ item.date | date: '%Y-%m-%d' }}">
+                <span class="home-briefing-row__day">{{ item.date | date: '%d' | remove_first: '0' }}</span>
+                <span class="home-briefing-row__mon">{{ item.date | date: '%b' }}</span>
+              </time>
+              <span class="home-briefing-row__body">
+                {% if item.category %}
+                <span class="home-briefing-cat" data-category="{{ item.category | downcase }}">{{ item.category }}</span>
+                {% endif %}
+                <span class="home-briefing-row__title">{{ item.title }}</span>
+              </span>
+            </a>
+          </li>
+          {% endfor %}
+        </ol>
+      </div>
     </div>
 
     <p class="home-news-more reveal-target">
