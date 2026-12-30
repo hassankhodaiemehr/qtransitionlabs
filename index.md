@@ -687,15 +687,20 @@ script: /assets/js/home.js
     {% assign signal_items = site.news | sort: 'date' | reverse %}
     <div class="home-briefing">
       <div class="home-briefing__bar reveal-target">
-        <p class="home-briefing__note"><span class="home-briefing__pulse" aria-hidden="true"></span>Newest from the QTL desk</p>
-        <span class="home-briefing__count">{{ site.news | size }} briefings in the archive</span>
+        <p class="home-briefing__note"><span class="home-briefing__pulse" aria-hidden="true"></span>Signal desk · six newest transmissions</p>
+        <span class="home-briefing__count">{{ site.news | size }} briefings held in the archive</span>
       </div>
 
       <div class="home-briefing__board">
-        {% for item in signal_items limit: 1 %}
-        <article class="home-briefing-lead reveal-target">
+        {% for item in signal_items limit: 6 %}
+        {% if forloop.first %}
+        <article class="home-briefing-lead reveal-target" data-category="{{ item.category | downcase | default: 'update' }}">
+          <span class="home-briefing-lead__stamp" aria-hidden="true">
+            <span class="home-briefing-lead__stamp-day">{{ item.date | date: '%d' | remove_first: '0' }}</span>
+            <span class="home-briefing-lead__stamp-mon">{{ item.date | date: '%b' }}</span>
+          </span>
           <div class="home-briefing-lead__meta">
-            <span class="home-briefing-kicker">Lead signal</span>
+            <span class="home-briefing-kicker">Transmission 01</span>
             {% if item.category %}
             <span class="home-briefing-cat" data-category="{{ item.category | downcase }}">{{ item.category }}</span>
             {% endif %}
@@ -705,29 +710,31 @@ script: /assets/js/home.js
             <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %d, %Y' }}</time>
           </div>
           <h3 class="home-briefing-lead__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
-          <p class="home-briefing-lead__excerpt">{{ item.excerpt | strip_html | truncate: 220 }}</p>
-          <a href="{{ item.url | relative_url }}" class="home-briefing-lead__cta">Read the briefing</a>
+          <p class="home-briefing-lead__excerpt">{{ item.excerpt | strip_html | truncate: 240 }}</p>
+          <svg class="home-briefing-wave" viewBox="0 0 320 36" aria-hidden="true" focusable="false">
+            <path d="M0 20 C 18 20, 22 8, 40 8 S 58 28, 78 28 S 96 12, 116 12 S 136 26, 156 26 S 176 6, 198 6 S 216 24, 236 24 S 256 14, 276 14 S 296 22, 320 18"/>
+          </svg>
+          <a href="{{ item.url | relative_url }}" class="home-briefing-lead__cta">Open the briefing</a>
         </article>
+        {% else %}
+        <article class="home-briefing-tile reveal-target" data-category="{{ item.category | downcase | default: 'update' }}">
+          <a class="home-briefing-tile__link" href="{{ item.url | relative_url }}">
+            <span class="home-briefing-tile__top">
+              <span class="home-briefing-tile__index">0{{ forloop.index }}</span>
+              {% if item.category %}
+              <span class="home-briefing-cat" data-category="{{ item.category | downcase }}">{{ item.category }}</span>
+              {% endif %}
+              <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %d' }}</time>
+            </span>
+            <span class="home-briefing-tile__title">{{ item.title }}</span>
+            <span class="home-briefing-tile__excerpt">{{ item.excerpt | strip_html | truncate: 110 }}</span>
+            {% if item.source_name %}
+            <span class="home-briefing-tile__source">{{ item.source_name }}</span>
+            {% endif %}
+          </a>
+        </article>
+        {% endif %}
         {% endfor %}
-
-        <ol class="home-briefing-rail" aria-label="More recent signals">
-          {% for item in signal_items limit: 5 offset: 1 %}
-          <li class="reveal-target">
-            <a class="home-briefing-row" href="{{ item.url | relative_url }}">
-              <time class="home-briefing-row__date" datetime="{{ item.date | date: '%Y-%m-%d' }}">
-                <span class="home-briefing-row__day">{{ item.date | date: '%d' | remove_first: '0' }}</span>
-                <span class="home-briefing-row__mon">{{ item.date | date: '%b' }}</span>
-              </time>
-              <span class="home-briefing-row__body">
-                {% if item.category %}
-                <span class="home-briefing-cat" data-category="{{ item.category | downcase }}">{{ item.category }}</span>
-                {% endif %}
-                <span class="home-briefing-row__title">{{ item.title }}</span>
-              </span>
-            </a>
-          </li>
-          {% endfor %}
-        </ol>
       </div>
     </div>
 
