@@ -56,6 +56,33 @@
     linear-gradient(180deg, rgba(2, 6, 23, 0.28) 0%, rgba(2, 6, 23, 0.08) 46%, rgba(2, 6, 23, 0.55) 100%);
 }
 
+body.light-mode .hero-film {
+  opacity: 1;
+}
+
+body.light-mode .hero-film-shade {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.18) 0%, rgba(11, 28, 54, 0.04) 46%, rgba(8, 20, 42, 0.02) 100%),
+    linear-gradient(180deg, rgba(8, 20, 42, 0.06) 0%, rgba(8, 20, 42, 0.16) 100%);
+}
+
+body.light-mode .homepage .film-scene,
+body.light-mode .homepage .film-scene h2 {
+  color: #ffffff;
+}
+
+body.light-mode .film-scene {
+  background-color: #020617;
+}
+
+body.light-mode .homepage .film-scene__copy p:not(.film-scene__eyebrow) {
+  color: #e2e8f0;
+}
+
+body.light-mode .homepage .film-scene__eyebrow {
+  color: #93c5fd;
+}
+
 .site-film.is-still {
   display: none;
 }

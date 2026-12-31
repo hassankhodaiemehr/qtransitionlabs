@@ -10,24 +10,55 @@ function initHeroFilm() {
   if (!videos.length) return;
 
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  function prepare(video) {
+    video.controls = false;
+    video.removeAttribute('controls');
+    video.muted = true;
+    video.playsInline = true;
+  }
+
+  function playVideo(video) {
+    video.preload = 'auto';
+    var play = video.play();
+    if (play && typeof play.catch === 'function') play.catch(function () {});
+  }
+
   function sync() {
     videos.forEach(function (video) {
-      video.controls = false;
-      video.removeAttribute('controls');
+      prepare(video);
       if (reduce.matches) {
         video.pause();
         video.classList.add('is-still');
         return;
       }
       video.classList.remove('is-still');
-      var play = video.play();
-      if (play && typeof play.catch === 'function') play.catch(function () {});
     });
   }
 
   sync();
   if (typeof reduce.addEventListener === 'function') {
     reduce.addEventListener('change', sync);
+  }
+
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var video = entry.target;
+        if (reduce.matches) return;
+        if (entry.isIntersecting) {
+          playVideo(video);
+        } else {
+          video.pause();
+        }
+      });
+    }, { threshold: 0.2 });
+
+    videos.forEach(function (video) {
+      observer.observe(video);
+    });
+  } else if (!reduce.matches) {
+    videos.forEach(playVideo);
   }
 }
 

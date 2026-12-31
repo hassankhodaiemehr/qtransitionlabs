@@ -401,13 +401,12 @@ script: /assets/js/home.js
   <section class="film-scene" id="films" aria-labelledby="film-archive-heading">
     <video
       class="site-film film-scene__video"
-      autoplay
       muted
       loop
       playsinline
       disablepictureinpicture
       controlslist="nodownload nofullscreen noremoteplayback"
-      preload="metadata"
+      preload="none"
       poster="{{ '/assets/img/film-archive-poster.jpg' | relative_url }}"
       aria-hidden="true"
     >
@@ -424,13 +423,12 @@ script: /assets/js/home.js
   <section class="film-scene film-scene--lattice" aria-labelledby="film-lattice-heading">
     <video
       class="site-film film-scene__video"
-      autoplay
       muted
       loop
       playsinline
       disablepictureinpicture
       controlslist="nodownload nofullscreen noremoteplayback"
-      preload="metadata"
+      preload="none"
       poster="{{ '/assets/img/film-lattice-poster.jpg' | relative_url }}"
       aria-hidden="true"
     >
